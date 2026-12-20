@@ -1,0 +1,75 @@
+{
+  "esquema": 1,
+  "estado": "borrador",
+  "nota": "Rutas relativas a esta carpeta. Los nombres de personaje vienen del brief original y están por confirmar. Las imágenes de esta carpeta son provisionales hasta que el titular aporte las suyas (ver RECURSOS-PENDIENTES.md).",
+  "iconos": {
+    "soi": {
+      "personaje": "Soi Minasuki",
+      "nombre_estado": "por confirmar",
+      "alt": "Soi, personaje de SORENA",
+      "svg": {
+        "light": "svg/soi-light.svg",
+        "dark": "svg/soi-dark.svg"
+      },
+      "png": {
+        "light": "png/soi-light-128.png",
+        "dark": "png/soi-dark-128.png"
+      }
+    },
+    "rena": {
+      "personaje": "Rena Akanabe",
+      "nombre_estado": "por confirmar",
+      "alt": "Rena, personaje de SORENA",
+      "svg": {
+        "light": "svg/rena-light.svg",
+        "dark": "svg/rena-dark.svg"
+      },
+      "png": {
+        "light": "png/rena-light-128.png",
+        "dark": "png/rena-dark-128.png"
+      }
+    },
+    "nagi": {
+      "personaje": "Nagi Kurose",
+      "nombre_estado": "por confirmar",
+      "alt": "Nagi, personaje de SORENA",
+      "svg": {
+        "light": "svg/nagi-light.svg",
+        "dark": "svg/nagi-dark.svg"
+      },
+      "png": {
+        "light": "png/nagi-light-128.png",
+        "dark": "png/nagi-dark-128.png"
+      }
+    }
+  },
+  "titulares": {
+    "cuentas_github": [
+      "farllirs"
+    ],
+    "alias": [
+      "xzp",
+      "nyxur"
+    ],
+    "nota_alias": "xzp es un alias; nyxur es la cuenta de npm (también como ámbito @nyxur/).",
+    "estado": "confirmado"
+  },
+  "licencia": {
+    "estado": "pendiente",
+    "archivo": "../LICENCIA-PERSONAJES.md",
+    "url": null,
+    "identificador": null
+  },
+  "terceros_permitidos": false,
+  "tamano_minimo_px": 40,
+  "ancho_por_defecto_px": {
+    "pie": 56,
+    "separador": 64,
+    "secreto": 72
+  },
+  "ubicaciones": [
+    "pie",
+    "separador",
+    "secreto"
+  ]
+}

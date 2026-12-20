@@ -1,0 +1,201 @@
+{
+  "esquema": 1,
+  "politica": "Las imágenes del proyecto son del titular. Todo archivo procesado por Claude se lista aquí y queda como provisional hasta que el titular aporte el suyo. Ninguna imagen se edita, recolorea ni exporta sin que se pida.",
+  "archivos": [
+    {
+      "ruta": "identity/banner/png/sorena-banner-dark.png",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "46344c3ee9621760bfef21ca1ebbc132fd9256b9dea1a25341b4cc0c41ba5c4d"
+    },
+    {
+      "ruta": "identity/banner/png/sorena-banner-dark@2x.png",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "7378a7c6b06b0670a8705c86b7a7956a1650a0dbfb73e33cf4975f88b667a620"
+    },
+    {
+      "ruta": "identity/banner/png/sorena-banner-light.png",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "21523a702ef085ac8f78a482f4a7aaef491b68997fcc78fda075d5c20c93158c"
+    },
+    {
+      "ruta": "identity/banner/png/sorena-banner-light@2x.png",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "10cf4071c1adc536054a6cbd70fbbb8115043713a58c1ec96d4e26be6e2a84d1"
+    },
+    {
+      "ruta": "identity/banner/svg/sorena-banner-dark.svg",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "b835343ed24303102e811b06fa89904305e6935b208d11f42b1d1d316faef9ae"
+    },
+    {
+      "ruta": "identity/banner/svg/sorena-banner-light.svg",
+      "autoria": "Claude con arte del titular",
+      "tratamiento": "composición hecha por Claude con los iconos del titular",
+      "estado": "provisional",
+      "reemplazar_con": "Banner del titular, o confirmación de que se conserva esta composición",
+      "sha256": "202e5d0e33a52801f375c07bd1f0fa17cc3f6d70a170a032d07f2dd8722c847e"
+    },
+    {
+      "ruta": "identity/iconos/dark/nagi-amber-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "recoloreado por Claude (solo el color de relleno)",
+      "estado": "provisional",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
+    },
+    {
+      "ruta": "identity/iconos/dark/rena-red-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "recoloreado por Claude (solo el color de relleno)",
+      "estado": "provisional",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "0d28c68a5630b289893d5bea3f546b76a898a3abeec0105fdd4f95a3b2a23cea"
+    },
+    {
+      "ruta": "identity/iconos/dark/soi-blue-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "recoloreado por Claude (solo el color de relleno)",
+      "estado": "provisional",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "687df822c2454f6eaa745e5a5edeb6a1b8bf7ef0be4ad10395fa96ac5878129e"
+    },
+    {
+      "ruta": "identity/iconos/originales/nagi-amber.svg",
+      "autoria": "titular",
+      "tratamiento": "ninguno",
+      "estado": "original",
+      "nota": "Entregado por el titular; verificado byte a byte contra el brief original.",
+      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
+    },
+    {
+      "ruta": "identity/iconos/originales/rena-red.svg",
+      "autoria": "titular",
+      "tratamiento": "ninguno",
+      "estado": "original",
+      "nota": "Entregado por el titular; verificado byte a byte contra el brief original.",
+      "sha256": "52d277ff7c3f9f8b575e4113667ed46bfab6be6e65febdbc57c99b92c60d7cfb"
+    },
+    {
+      "ruta": "identity/iconos/originales/soi-blue.svg",
+      "autoria": "titular",
+      "tratamiento": "ninguno",
+      "estado": "original",
+      "nota": "Entregado por el titular; verificado byte a byte contra el brief original.",
+      "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb"
+    },
+    {
+      "ruta": "identity/marca/png/nagi-dark-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "8178f3dd890c16e02cac9cb91b78109e98c9f44663c9bcf6f91f350387971d33"
+    },
+    {
+      "ruta": "identity/marca/png/nagi-light-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "8178f3dd890c16e02cac9cb91b78109e98c9f44663c9bcf6f91f350387971d33"
+    },
+    {
+      "ruta": "identity/marca/png/rena-dark-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "ea01396d4f9c6a2023e979c8ed8011f96fc028aa34434ac46abecac111f4ec7e"
+    },
+    {
+      "ruta": "identity/marca/png/rena-light-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "b9db5329352d57f4e2c5bed7689a32bca559d58dbf2dbc480233717890dce551"
+    },
+    {
+      "ruta": "identity/marca/png/soi-dark-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "6f3a57be8675847592bb3c57ae5e4ae949021a3b2bb5e653c15fa2b74df180ff"
+    },
+    {
+      "ruta": "identity/marca/png/soi-light-128.png",
+      "autoria": "titular + Claude",
+      "tratamiento": "exportado a PNG por Claude (resvg)",
+      "estado": "provisional",
+      "reemplazar_con": "PNG de 128 px de ancho, fondo transparente, exportado por el titular",
+      "sha256": "39cec07c1c92a52d56dc6ccfe1fd45cc159722c14bec56b8bec79ffa05702e25"
+    },
+    {
+      "ruta": "identity/marca/svg/nagi-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "copia de la recoloración provisional",
+      "estado": "provisional",
+      "copiaDe": "identity/iconos/dark/nagi-amber-dark.svg",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
+    },
+    {
+      "ruta": "identity/marca/svg/nagi-light.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta",
+      "estado": "original",
+      "copiaDe": "identity/iconos/originales/nagi-amber.svg",
+      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
+    },
+    {
+      "ruta": "identity/marca/svg/rena-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "copia de la recoloración provisional",
+      "estado": "provisional",
+      "copiaDe": "identity/iconos/dark/rena-red-dark.svg",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "0d28c68a5630b289893d5bea3f546b76a898a3abeec0105fdd4f95a3b2a23cea"
+    },
+    {
+      "ruta": "identity/marca/svg/rena-light.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta",
+      "estado": "original",
+      "copiaDe": "identity/iconos/originales/rena-red.svg",
+      "sha256": "52d277ff7c3f9f8b575e4113667ed46bfab6be6e65febdbc57c99b92c60d7cfb"
+    },
+    {
+      "ruta": "identity/marca/svg/soi-dark.svg",
+      "autoria": "titular + Claude",
+      "tratamiento": "copia de la recoloración provisional",
+      "estado": "provisional",
+      "copiaDe": "identity/iconos/dark/soi-blue-dark.svg",
+      "reemplazar_con": "Versión del titular para fondo oscuro",
+      "sha256": "687df822c2454f6eaa745e5a5edeb6a1b8bf7ef0be4ad10395fa96ac5878129e"
+    },
+    {
+      "ruta": "identity/marca/svg/soi-light.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta",
+      "estado": "original",
+      "copiaDe": "identity/iconos/originales/soi-blue.svg",
+      "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "extractor": {
+    "version": "0.1.0",
+    "esquema": 1
+  },
+  "proyecto": "sorena-readme-skill",
+  "identidad": {
+    "nombre": {
+      "valor": "sorena-readme-skill",
+      "estado": "inferido",
+      "fuente": "nombre de la carpeta"
+    }
+  },
+  "proposito": {
+    "valor": "Skill de diseño de documentación para GitHub. Entiende un proyecto, propone una estrategia de README, construye el apartado visual y muestra una vista previa fiel a GitHub antes de publicar. Sirve para el README de un repositorio y para el README del perfil personal.",
+    "estado": "observado",
+    "fuente": "README.md:10"
+  },
+  "tipoDeProyecto": {
+    "dominante": {
+      "valor": "sin determinar",
+      "estado": "desconocido",
+      "fuente": null,
+      "razon": "ninguna regla coincidió"
+    },
+    "candidatos": []
+  },
+  "uso": {},
+  "tecnologia": {
+    "lenguajes": {
+      "valor": [
+        {
+          "lenguaje": "JavaScript",
+          "archivos": 10,
+          "porcentaje": 100
+        }
+      ],
+      "estado": "observado",
+      "fuente": "extensiones de archivo",
+      "razon": "cuenta de archivos, no de líneas"
+    },
+    "manifiestos": []
+  },
+  "estructura": {
+    "carpetas": [
+      {
+        "carpeta": "docs",
+        "rol": "documentación",
+        "estado": "inferido",
+        "fuente": "nombre de la carpeta"
+      },
+      {
+        "carpeta": "identity",
+        "rol": null,
+        "estado": "desconocido",
+        "fuente": "nombre de la carpeta"
+      },
+      {
+        "carpeta": "references",
+        "rol": null,
+        "estado": "desconocido",
+        "fuente": "nombre de la carpeta"
+      },
+      {
+        "carpeta": "research",
+        "rol": null,
+        "estado": "desconocido",
+        "fuente": "nombre de la carpeta"
+      },
+      {
+        "carpeta": "tests",
+        "rol": "pruebas",
+        "estado": "inferido",
+        "fuente": "nombre de la carpeta"
+      },
+      {
+        "carpeta": "tools",
+        "rol": null,
+        "estado": "desconocido",
+        "fuente": "nombre de la carpeta"
+      }
+    ],
+    "entradas": [],
+    "archivos": 61,
+    "carpetasContadas": 25
+  },
+  "documentacion": {
+    "readme": {
+      "valor": "README.md",
+      "estado": "observado",
+      "fuente": "README.md"
+    },
+    "analisisReadme": {
+      "archivo": "README.md",
+      "lineas": 66,
+      "encabezados": [
+        {
+          "nivel": 1,
+          "texto": "SORENA README Skill",
+          "linea": 8
+        },
+        {
+          "nivel": 2,
+          "texto": "Probarlo",
+          "linea": 15
+        },
+        {
+          "nivel": 2,
+          "texto": "Qué hace",
+          "linea": 25
+        },
+        {
+          "nivel": 2,
+          "texto": "Estructura",
+          "linea": 33
+        },
+        {
+          "nivel": 2,
+          "texto": "Principios",
+          "linea": 50
+        },
+        {
+          "nivel": 2,
+          "texto": "Identidad",
+          "linea": 59
+        },
+        {
+          "nivel": 2,
+          "texto": "Origen y licencia",
+          "linea": 63
+        }
+      ],
+      "imagenes": [
+        {
+          "tipo": "html",
+          "ruta": "identity/banner/png/sorena-banner-light@2x.png",
+          "alt": "SORENA: colectivo de Soi, Rena y Nagi",
+          "linea": 4
+        }
+      ],
+      "enlacesRelativos": 3,
+      "insignias": 0,
+      "picture": {
+        "usa": true,
+        "fuentesTema": [
+          {
+            "media": "(prefers-color-scheme: dark)",
+            "srcset": "identity/banner/png/sorena-banner-dark@2x.png",
+            "linea": 3
+          }
+        ]
+      },
+      "bloquesCodigo": {
+        "total": 2,
+        "lenguajes": [
+          "bash",
+          "text"
+        ]
+      },
+      "alertas": 1,
+      "plegables": 0,
+      "mermaid": 0,
+      "problemas": [],
+      "proposito": {
+        "valor": "Skill de diseño de documentación para GitHub. Entiende un proyecto, propone una estrategia de README, construye el apartado visual y muestra una vista previa fiel a GitHub antes de publicar. Sirve para el README de un repositorio y para el README del perfil personal.",
+        "linea": 10
+      }
+    },
+    "carpetaDocs": {
+      "valor": true,
+      "estado": "observado",
+      "fuente": "estructura"
+    },
+    "archivos": {
+      "changelog": null,
+      "contributing": null,
+      "security": null,
+      "code_of_conduct": null,
+      "citation": null
+    },
+    "licencia": null
+  },
+  "automatizacion": {
+    "workflows": [],
+    "dockerfile": false,
+    "plantillasIssues": false,
+    "dependabot": false
+  },
+  "recursosVisuales": {
+    "total": 26,
+    "lista": [
+      {
+        "ruta": "identity/banner/png/exploracion-nombres.png",
+        "bytes": 105329
+      },
+      {
+        "ruta": "identity/banner/png/sorena-banner-dark.png",
+        "bytes": 70847
+      },
+      {
+        "ruta": "identity/banner/png/sorena-banner-dark@2x.png",
+        "bytes": 168901
+      },
+      {
+        "ruta": "identity/banner/png/sorena-banner-light.png",
+        "bytes": 70894
+      },
+      {
+        "ruta": "identity/banner/png/sorena-banner-light@2x.png",
+        "bytes": 164844
+      },
+      {
+        "ruta": "identity/banner/svg/exploracion-nombres.svg",
+        "bytes": 355387
+      },
+      {
+        "ruta": "identity/banner/svg/sorena-banner-dark.svg",
+        "bytes": 137903
+      },
+      {
+        "ruta": "identity/banner/svg/sorena-banner-light.svg",
+        "bytes": 137904
+      },
+      {
+        "ruta": "identity/iconos/dark/nagi-amber-dark.svg",
+        "bytes": 25028
+      },
+      {
+        "ruta": "identity/iconos/dark/rena-red-dark.svg",
+        "bytes": 9487
+      },
+      {
+        "ruta": "identity/iconos/dark/soi-blue-dark.svg",
+        "bytes": 43222
+      },
+      {
+        "ruta": "identity/iconos/originales/nagi-amber.svg",
+        "bytes": 25028
+      },
+      {
+        "ruta": "identity/iconos/originales/rena-red.svg",
+        "bytes": 9487
+      },
+      {
+        "ruta": "identity/iconos/originales/soi-blue.svg",
+        "bytes": 43222
+      },
+      {
+        "ruta": "identity/marca/png/nagi-dark-128.png",
+        "bytes": 8325
+      },
+      {
+        "ruta": "identity/marca/png/nagi-light-128.png",
+        "bytes": 8325
+      },
+      {
+        "ruta": "identity/marca/png/rena-dark-128.png",
+        "bytes": 4313
+      },
+      {
+        "ruta": "identity/marca/png/rena-light-128.png",
+        "bytes": 4207
+      },
+      {
+        "ruta": "identity/marca/png/soi-dark-128.png",
+        "bytes": 8364
+      },
+      {
+        "ruta": "identity/marca/png/soi-light-128.png",
+        "bytes": 8536
+      },
+      {
+        "ruta": "identity/marca/svg/nagi-dark.svg",
+        "bytes": 25028
+      },
+      {
+        "ruta": "identity/marca/svg/nagi-light.svg",
+        "bytes": 25028
+      },
+      {
+        "ruta": "identity/marca/svg/rena-dark.svg",
+        "bytes": 9487
+      },
+      {
+        "ruta": "identity/marca/svg/rena-light.svg",
+        "bytes": 9487
+      },
+      {
+        "ruta": "identity/marca/svg/soi-dark.svg",
+        "bytes": 43222
+      },
+      {
+        "ruta": "identity/marca/svg/soi-light.svg",
+        "bytes": 43222
+      }
+    ]
+  },
+  "preguntas": [
+    "¿Quién es el público objetivo?",
+    "¿Qué licencia tiene o debería tener?",
+    "¿Cómo se instala o se ejecuta?",
+    "¿Cuál es el nombre oficial del proyecto?"
+  ],
+  "omitidos": {
+    "porGitignore": 0,
+    "carpetasPorDefecto": 0,
+    "porSeguridad": [],
+    "archivosDemasiadoGrandes": [],
+    "limiteDeArchivosAlcanzado": false
+  }
+}

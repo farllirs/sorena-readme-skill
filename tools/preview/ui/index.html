@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Vista previa — SORENA</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312103B'/%3E%3Ccircle cx='10.5' cy='16' r='3' fill='%23B9B7F7'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23EE6A82'/%3E%3Ccircle cx='21.5' cy='16' r='3' fill='%23F5A524'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/ui/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <div class="barra">
+    <div class="barra-izq">
+      <span class="barra-marca"><span class="barra-punto" aria-hidden="true"></span>SORENA <span class="barra-sub">vista previa local</span></span>
+      <span class="barra-version" id="version-preview" hidden></span>
+      <input id="buscar" class="buscar" type="search" placeholder="Buscar en README, archivos y auditoría… (/)" aria-label="Buscar en el README, los archivos y la auditoría" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="barra-controles">
+      <label class="control"><span>Vista</span>
+        <select id="vista">
+          <option value="repo">Repositorio</option>
+          <option value="perfil">Perfil</option>
+        </select>
+      </label>
+      <label class="control"><span>Tema</span>
+        <select id="tema">
+          <option value="claro">Claro</option>
+          <option value="oscuro">Oscuro</option>
+        </select>
+      </label>
+      <label class="control"><span>Ancho</span>
+        <select id="ancho">
+          <option value="escritorio">Escritorio</option>
+          <option value="movil">Móvil (375 px)</option>
+        </select>
+      </label>
+      <button id="recargar" class="btn-recargar" type="button">Recargar</button>
+    </div>
+  </div>
+
+  <header class="cabecera">
+    <div class="cabecera-fila">
+      <span class="marca-repo" id="marca-repo">
+        <svg id="icono-repo" class="icono-repo" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 8h8M8 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <img id="logo-repo" class="logo-repo" alt="" hidden>
+      </span>
+      <a id="enlace-repo" class="ruta" title="Abrir el repositorio si el manifiesto declara su URL"><span id="propietario">usuario</span><span class="ruta-sep" aria-hidden="true">/</span><strong id="nombre-repo">proyecto</strong></a>
+      <span class="etiqueta-publico">Public</span>
+      <a class="version-repo" id="version-repo" target="_blank" rel="noopener noreferrer" hidden></a>
+      <span class="estado-preview" id="estado-preview" role="status" aria-live="polite">Solo lectura</span>
+    </div>
+    <nav class="pestanas" aria-label="Secciones simuladas">
+      <span class="pestana activa">Code</span>
+      <span class="pestana">Issues</span>
+      <span class="pestana">Pull requests</span>
+      <span class="pestana">Actions</span>
+      <span class="pestana">Projects</span>
+      <span class="pestana">Wiki</span>
+      <span class="pestana">Security</span>
+      <span class="pestana">Insights</span>
+    </nav>
+  </header>
+
+  <div class="contenido" id="contenido">
+    <main class="principal">
+      <section id="vista-repo" aria-label="Vista de repositorio">
+        <div class="fila-rama">
+          <span class="selector-rama" aria-disabled="true">main ▾</span>
+          <span class="nota-rama">Rama simulada · solo lectura</span>
+        </div>
+
+        <table class="archivos" aria-label="Archivos del proyecto">
+          <thead>
+            <tr><th>Nombre</th><th>Tipo</th><th>Tamaño</th></tr>
+          </thead>
+          <tbody id="archivos"></tbody>
+        </table>
+
+        <section class="caja-readme">
+          <div class="caja-cabecera">
+            <span class="caja-titulo" id="titulo-readme">README</span>
+            <div class="caja-acciones">
+              <button id="btn-outline" type="button" aria-pressed="false">Outline</button>
+              <button id="btn-codigo" type="button" aria-pressed="false">Code</button>
+              <button id="btn-copiar" type="button" hidden>Copiar</button>
+            </div>
+          </div>
+          <nav id="outline" class="outline" hidden aria-label="Índice del README"></nav>
+          <article id="readme" class="markdown"></article>
+          <pre id="readme-codigo" class="readme-codigo" hidden><code></code></pre>
+        </section>
+      </section>
+
+      <section id="vista-perfil" hidden aria-label="Vista de perfil">
+        <div class="perfil">
+          <aside class="perfil-lateral">
+            <div class="avatar" id="avatar" aria-hidden="true">U</div>
+            <h2 id="perfil-nombre">usuario</h2>
+            <p class="perfil-bio">Perfil de demostración. Los datos personales no se inventan.</p>
+            <p class="perfil-meta">README del perfil en <code id="perfil-repo">usuario/usuario</code></p>
+          </aside>
+          <div class="perfil-principal">
+            <p class="perfil-aviso">Vista simulada del README de perfil. Repositorios fijados como marcadores.</p>
+            <section class="caja-readme">
+              <div class="caja-cabecera"><span class="caja-titulo" id="titulo-perfil">usuario/usuario</span></div>
+              <article id="readme-perfil" class="markdown"></article>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="lateral" aria-label="Fidelidad y comprobaciones">
+      <section class="panel panel-auditoria">
+        <h2>Auditoría</h2>
+        <p class="panel-nota">Claridad, prueba, estructura, accesibilidad, portabilidad e higiene.</p>
+        <div class="auditoria-cabecera">
+          <span class="puntuacion" id="puntuacion" aria-label="Puntuación de la auditoría">—</span>
+          <span class="nivel-auditoria" id="nivel-auditoria"></span>
+        </div>
+        <div class="barra-puntuacion" aria-hidden="true"><span id="barra-puntuacion"></span></div>
+        <ul id="auditoria-categorias" class="auditoria-categorias"></ul>
+        <ul id="auditoria" class="lista-hallazgos"></ul>
+      </section>
+      <section class="panel panel-busqueda">
+        <h2>Búsqueda</h2>
+        <p class="panel-nota" id="buscar-estado">Escribe arriba para buscar en el README, los archivos y la auditoría.</p>
+        <ul id="resultados" class="lista-resultados"></ul>
+      </section>
+      <section class="panel panel-enlaces">
+        <h2>Enlaces</h2>
+        <p class="panel-nota" id="enlaces-nota">Repositorio y última versión según el manifiesto.</p>
+        <ul id="enlaces" class="lista-enlaces"></ul>
+      </section>
+      <section class="panel panel-motor">
+        <h2>Motor y sugerencias</h2>
+        <p class="panel-nota" id="motor-estado">Comprobando el motor de renderizado…</p>
+        <label class="control-motor" for="motor-receta">Quiero crear</label>
+        <select id="motor-receta" aria-label="Tipo de activo a generar">
+          <option value="tarjetas">Tarjetas y datos (SVG nativo)</option>
+          <option value="portada">Portada PNG (motor)</option>
+          <option value="animacion">Animación (motor)</option>
+          <option value="propio">Tarjeta o imagen propia (HTML)</option>
+        </select>
+        <pre class="motor-comando"><code id="motor-comando">—</code></pre>
+        <button id="motor-copiar" class="btn-copiar-comando" type="button">Copiar comando</button>
+        <p class="panel-nota" id="motor-nota"></p>
+      </section>
+      <section class="panel">
+        <h2>Fidelidad</h2>
+        <p class="panel-nota">Cada función que usa el README, con su nivel de evidencia.</p>
+        <ul id="fidelidad" class="lista-fidelidad"></ul>
+      </section>
+      <section class="panel">
+        <h2>Comprobaciones</h2>
+        <p class="panel-nota">Lo que detecta el extractor sobre el README.</p>
+        <ul id="problemas" class="lista-problemas"></ul>
+      </section>
+      <section class="panel">
+        <h2>Avisos del render</h2>
+        <p class="panel-nota">Saneado y límites de la simulación.</p>
+        <ul id="avisos" class="lista-problemas"></ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="pie">
+    <p>Simulación; no afiliada a GitHub. El render es una aproximación declarada, no pixel-perfect.</p>
+  </footer>
+
+  <script src="/ui/app.js"></script>
+</body>
+</html>

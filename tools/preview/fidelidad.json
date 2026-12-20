@@ -1,0 +1,195 @@
+{
+  "esquema": 1,
+  "referencia": "references/github-markdown.md",
+  "nota": "Cada fila enlaza con la matriz de referencias. Estado: documentada, tercero, sin verificar, no emulado u obsoleta. La vista previa etiqueta lo que usa el README con este mismo estado.",
+  "funciones": [
+    {
+      "id": "encabezados",
+      "nombre": "Encabezados y anclas",
+      "fila": "Encabezados `#` a `######`",
+      "estado": "documentada",
+      "nota": "Anclas en minúsculas, espacios a guiones, duplicados con -1, -2."
+    },
+    {
+      "id": "anclas",
+      "nombre": "Anclas de sección",
+      "fila": "Anclas de sección",
+      "estado": "documentada",
+      "nota": "Si cambia un encabezado, cambian los enlaces."
+    },
+    {
+      "id": "ancla-propia",
+      "nombre": "Ancla propia",
+      "fila": "Ancla propia `<a name=\"x\"></a>`",
+      "estado": "documentada",
+      "nota": "No aparece en el índice."
+    },
+    {
+      "id": "enfasis",
+      "nombre": "Negrita, cursiva, tachado, sub, sup, ins",
+      "fila": "Negrita, cursiva, tachado, `<sub>`, `<sup>`, `<ins>`",
+      "estado": "documentada"
+    },
+    {
+      "id": "citas",
+      "nombre": "Citas",
+      "fila": "Citas `>`",
+      "estado": "documentada"
+    },
+    {
+      "id": "codigo",
+      "nombre": "Código en línea y bloques",
+      "fila": "Código en línea y bloques con ```",
+      "estado": "documentada",
+      "nota": "El resaltado por lenguaje no se emula: el bloque se muestra sin colores."
+    },
+    {
+      "id": "saltos",
+      "nombre": "Saltos de línea",
+      "fila": "Saltos de línea en `.md`",
+      "estado": "documentada",
+      "nota": "Un salto simple no separa línea."
+    },
+    {
+      "id": "listas",
+      "nombre": "Listas, anidadas y tareas",
+      "fila": "Listas, anidadas y tareas `- [x]`",
+      "estado": "documentada"
+    },
+    {
+      "id": "tablas",
+      "nombre": "Tablas",
+      "fila": "Tablas GFM con `\\|`",
+      "estado": "documentada"
+    },
+    {
+      "id": "pies",
+      "nombre": "Pies de nota",
+      "fila": "Pie de nota `[^1]`",
+      "estado": "documentada"
+    },
+    {
+      "id": "emoji",
+      "nombre": "Emoji por código",
+      "fila": "Emoji `:codigo:`",
+      "estado": "no emulado",
+      "nota": "Se muestra el código tal cual, sin convertirlo en emoji."
+    },
+    {
+      "id": "comentarios",
+      "nombre": "Comentarios HTML",
+      "fila": "Comentarios `<!-- -->`",
+      "estado": "documentada",
+      "nota": "Se eliminan del render, como en GitHub."
+    },
+    {
+      "id": "escape",
+      "nombre": "Escape con barra invertida",
+      "fila": "Escape con `\\`",
+      "estado": "documentada"
+    },
+    {
+      "id": "kbd",
+      "nombre": "Tecla `<kbd>`",
+      "fila": "`<kbd>`",
+      "estado": "sin verificar"
+    },
+    {
+      "id": "matematicas",
+      "nombre": "Matemáticas `$...$`",
+      "fila": "Matemáticas `$...$`",
+      "estado": "sin verificar"
+    },
+    {
+      "id": "enlaces-relativos",
+      "nombre": "Enlaces e imágenes relativos",
+      "fila": "Enlaces e imágenes relativos",
+      "estado": "documentada"
+    },
+    {
+      "id": "imagenes",
+      "nombre": "Imágenes Markdown",
+      "fila": "Imagen `![alt](ruta)`",
+      "estado": "documentada",
+      "nota": "El alt es obligatorio para este Skill."
+    },
+    {
+      "id": "picture",
+      "nombre": "`<picture>`",
+      "fila": "`<picture>`",
+      "estado": "documentada"
+    },
+    {
+      "id": "source-media",
+      "nombre": "Fuente por tema",
+      "fila": "`<source media=\"(prefers-color-scheme: dark\\|light)\">`",
+      "estado": "documentada",
+      "nota": "La vista previa resuelve la fuente en el servidor según el tema elegido."
+    },
+    {
+      "id": "picture-respaldo",
+      "nombre": "Imagen de respaldo de `<picture>`",
+      "fila": "Imagen de respaldo en `<picture>`",
+      "estado": "tercero",
+      "nota": "Inferido del estándar HTML, no de GitHub."
+    },
+    {
+      "id": "details",
+      "nombre": "`<details>` / `<summary>`",
+      "fila": "`<details>` / `<summary>`",
+      "estado": "documentada"
+    },
+    {
+      "id": "alertas",
+      "nombre": "Alertas",
+      "fila": "Alertas `> [!NOTE]`, `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`",
+      "estado": "documentada"
+    },
+    {
+      "id": "mermaid",
+      "nombre": "Mermaid",
+      "fila": "Mermaid ```` ```mermaid ````",
+      "estado": "no emulado",
+      "nota": "Se muestra el bloque de código y una etiqueta de no emulado."
+    },
+    {
+      "id": "geo",
+      "nombre": "GeoJSON y TopoJSON",
+      "fila": "```` ```geojson ````, ```` ```topojson ````",
+      "estado": "no emulado"
+    },
+    {
+      "id": "stl",
+      "nombre": "STL",
+      "fila": "```` ```stl ```` (STL ASCII)",
+      "estado": "no emulado"
+    },
+    {
+      "id": "html-permitido",
+      "nombre": "HTML permitido",
+      "fila": null,
+      "estado": "sin verificar",
+      "nota": "Se aplica una lista blanca aproximada; la lista real de GitHub no se consultó."
+    },
+    {
+      "id": "width-align",
+      "nombre": "Atributos `width` y `align`",
+      "fila": null,
+      "estado": "sin verificar"
+    },
+    {
+      "id": "style-script",
+      "nombre": "`<style>` y estilos en línea",
+      "fila": null,
+      "estado": "sin verificar",
+      "nota": "Se eliminan y se avisa; constan como no soportados en la referencia estudiada, sin prueba propia."
+    },
+    {
+      "id": "metodo-antiguo",
+      "nombre": "Sufijo `#gh-dark-mode-only`",
+      "fila": "`<source media=\"(prefers-color-scheme: dark\\|light)\">`",
+      "estado": "obsoleta",
+      "nota": "Método reemplazado según la documentación; la vista previa lo señala."
+    }
+  ]
+}

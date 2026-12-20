@@ -1,0 +1,27 @@
+{
+  "esquema": 1,
+  "nota": "Paletas para los activos generados. Cada tema define claro y oscuro con los mismos roles: fondo, tarjeta, linea, tinta, tenue y dos listas de color: acentos (marca, 3) y grafica (datos, 5). Los contrastes se comprueban en tests/activos/activos.test.mjs.",
+  "temas": {
+    "sorena": {
+      "nombre": "SORENA",
+      "claro": {
+        "fondo": "#F5F2EB",
+        "tarjeta": "#FDFBF7",
+        "linea": "#D9D3C6",
+        "tinta": "#12103B",
+        "tenue": "#6A6878",
+        "acentos": ["#12103B", "#C41E3A", "#CC6C04"],
+        "grafica": ["#4F46E5", "#C41E3A", "#B45309", "#0F766E", "#7C3AED"]
+      },
+      "oscuro": {
+        "fondo": "#0D0E14",
+        "tarjeta": "#171926",
+        "linea": "#2B2E40",
+        "tinta": "#F2EFE8",
+        "tenue": "#9497AB",
+        "acentos": ["#B9B7F7", "#EE6A82", "#F5A524"],
+        "grafica": ["#A7A5F4", "#E8506A", "#F5A524", "#3FB950", "#A78BFA"]
+      }
+    }
+  }
+}

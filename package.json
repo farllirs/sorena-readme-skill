@@ -1,0 +1,21 @@
+{
+  "name": "sorena-readme-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skill de diseño de README para GitHub: extrae, dirige lo visual, compone, previsualiza y valida.",
+  "scripts": {
+    "test": "node --test tests/*/*.test.mjs",
+    "preview": "node tools/preview/serve.mjs .",
+    "auditor": "node tools/auditor/auditar.mjs .",
+    "verificar": "node tools/recursos/verificar.mjs",
+    "activos": "node tools/activos/generar.mjs . --out assets"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farllirs/sorena-readme-skill.git"
+  },
+  "homepage": "https://github.com/farllirs/sorena-readme-skill#readme",
+  "bugs": {
+    "url": "https://github.com/farllirs/sorena-readme-skill/issues"
+  }
+}

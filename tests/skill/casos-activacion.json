@@ -1,0 +1,27 @@
+{
+  "nota": "Casos para medir la activación con un agente real. Las pruebas automáticas NO los ejecutan; solo validan el formato del Skill.",
+  "debe_activar": [
+    "crea el md de mi repositorio",
+    "crear repositorio nuevo para mi bot de Discord",
+    "hazme el readme de este proyecto",
+    "quiero un readme de perfil para mi GitHub",
+    "rediseña el README, está muy feo",
+    "ponle un banner al readme",
+    "mejora el .md de mi proyecto",
+    "make a README for this project",
+    "create a repo and write its README",
+    "how will this README look on GitHub?"
+  ],
+  "no_debe_activar": [
+    "escribe la documentación técnica completa de la API en docs/",
+    "crea una página web para mi proyecto",
+    "haz un commit y sube los cambios",
+    "arregla este bug en el código",
+    "traduce este texto al inglés",
+    "crea un widget para Android",
+    "genera una imagen de un personaje"
+  ],
+  "parcial": [
+    { "prompt": "crear repositorio", "nota": "Se activa para el README y el apartado visual; el resto (carpetas, licencia del código, CI) queda fuera y el Skill lo dice." }
+  ]
+}
