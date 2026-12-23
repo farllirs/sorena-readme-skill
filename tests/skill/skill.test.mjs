@@ -12,7 +12,7 @@ test('frontmatter válido según la especificación Agent Skills', () => {
   assert.ok(m, 'SKILL.md debe empezar con frontmatter');
   const name = campo('name'), desc = campo('description');
   assert.match(name, /^[a-z0-9]+(-[a-z0-9]+)*$/); assert.ok(name.length <= 64);
-  assert.equal(name, 'sorena-readme-skill');
+  assert.equal(name, 'sorena-skill');
   assert.ok(desc.length > 0 && desc.length <= 1024, `descripción de ${desc.length} caracteres`);
 });
 

@@ -389,17 +389,17 @@ test('CLI de la vista previa: ayuda y rechazo de opciones inválidas', () => {
 test('enlacesDeProyecto: normaliza el repositorio y deriva última versión, releases e incidencias', () => {
   const e = enlacesDeProyecto({
     identidad: {
-      repositorio: { valor: 'git+https://github.com/farllirs/sorena-readme-skill.git' },
-      web: { valor: 'https://github.com/farllirs/sorena-readme-skill#readme' },
+      repositorio: { valor: 'git+https://github.com/farllirs/sorena-skill.git' },
+      web: { valor: 'https://github.com/farllirs/sorena-skill#readme' },
       version: { valor: '0.5.0' },
     },
   });
   assert.equal(e.proveedor, 'github.com');
-  assert.equal(e.repositorio, 'https://github.com/farllirs/sorena-readme-skill');
-  assert.equal(e.ultimaVersion, 'https://github.com/farllirs/sorena-readme-skill/releases/latest');
-  assert.equal(e.versionTag, 'https://github.com/farllirs/sorena-readme-skill/releases/tag/v0.5.0');
-  assert.equal(e.releases, 'https://github.com/farllirs/sorena-readme-skill/releases');
-  assert.equal(e.issues, 'https://github.com/farllirs/sorena-readme-skill/issues');
+  assert.equal(e.repositorio, 'https://github.com/farllirs/sorena-skill');
+  assert.equal(e.ultimaVersion, 'https://github.com/farllirs/sorena-skill/releases/latest');
+  assert.equal(e.versionTag, 'https://github.com/farllirs/sorena-skill/releases/tag/v0.5.0');
+  assert.equal(e.releases, 'https://github.com/farllirs/sorena-skill/releases');
+  assert.equal(e.issues, 'https://github.com/farllirs/sorena-skill/issues');
   assert.equal(e.fuente, 'manifiesto');
   assert.equal(e.version, '0.5.0');
 });

@@ -6,7 +6,7 @@ Herramienta: `node tools/marca/elegir.mjs`. Configuración: `identity/marca/marc
 
 ## Reglas
 
-1. **Solo con derecho a usarlo.** Mientras la licencia de los personajes esté pendiente (`identity/LICENCIA-PERSONAJES.md`), la marca va **solo en proyectos del titular**. Se sabe por tres vías: la persona lo declara (`--es-mio`), el extractor detecta una cuenta o alias del titular (`farllirs` en `repositorio`/`autoria`/`web`; `xzp` o `nyxur` en `autoria`; ámbito npm `@nyxur/` en el nombre), o nada de eso y entonces **no se coloca**. Para otras personas se abre solo cuando el titular lo habilite (`terceros_permitidos`).
+1. **Siempre opcional.** La persona elige: personajes SORENA, los suyos (`--personajes propios --propios carpeta`) o ninguno. En proyectos del titular se ofrecen los SORENA; en los demás se pregunta antes y nunca se imponen. Uso no comercial permitido; el comercial requiere permiso previo (`identity/LICENCIA-PERSONAJES.md`).
 2. **Discreta, no invisible.** "Escondido" significa pequeño y plegado (por ejemplo dentro de un `<details>` cerrado), nunca oculto al renderizado. No se usan comentarios HTML, píxeles transparentes ni texto del color del fondo para firmar. Es la diferencia con las marcas de agua casi invisibles que se encontraron en la referencia estudiada.
 3. **Siempre informada.** El informe final dice qué icono, dónde y cómo quitarlo. Nunca queda una marca que la persona no sepa que existe.
 4. **Elegida o sorteada con semilla.** Por defecto el icono y la ubicación salen de un hash del nombre del proyecto: el mismo proyecto da siempre el mismo resultado y regenerar no cambia la marca. La persona puede imponer icono (`soi`, `rena`, `nagi`, `los-tres`) y ubicación, o pedir `ninguno`.
@@ -15,7 +15,7 @@ Herramienta: `node tools/marca/elegir.mjs`. Configuración: `identity/marca/marc
 7. **Recursos dentro del proyecto.** Se copian a la carpeta del proyecto (por defecto `assets/sorena/`). No se enlazan desde otro repositorio ni servicio.
 8. **Arte intacto.** Los originales no se recolorean ni se redibujan. Las variantes oscuras y los PNG de esta carpeta son **provisionales** (los procesó Claude) hasta que el titular aporte los suyos: ver `RECURSOS-PENDIENTES.md`.
 9. **Activos generados.** Las piezas de `tools/activos/` (tarjetas, insignias, portada, animación) son complementos generados por el agente, no iconos ni arte de los personajes; no deben recortar, recolorear ni imitar los iconos originales. Si un activo generado incluye el guiño, sigue estas mismas reglas y se informa igual.
-10. **No confundir con la marca del proyecto.** El icono o logotipo propio que detecta el extractor (`recursosVisuales.marca`) pertenece al proyecto y se reutiliza tal cual, sin recolorear; el guiño SORENA es aparte, discreto y solo para proyectos del titular. La vista previa muestra el icono o logo detectado en la cabecera cuando existe.
+10. **No confundir con la marca del proyecto.** El icono o logotipo propio que detecta el extractor (`recursosVisuales.marca`) pertenece al proyecto y se reutiliza tal cual, sin recolorear; el guiño de personajes es aparte, discreto y opcional. La vista previa muestra el icono o logo detectado en la cabecera cuando existe.
 
 ## Ubicaciones
 
@@ -47,6 +47,5 @@ Salida: `markdown` (el fragmento), `archivos_a_copiar`, `informe` (para entregar
 ## Qué sigue pendiente
 
 - Licencia y página de los personajes.
-- Confirmar los nombres oficiales de los personajes (las cuentas titulares ya están confirmadas).
-- Decidir si algún día se abre a terceros.
+- Publicar el medio de contacto para permisos.
 - Probar en un repositorio real cómo se ve el `<details>` y el `width`.

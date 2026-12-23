@@ -10,11 +10,12 @@
     "mejora el .md de mi proyecto",
     "make a README for this project",
     "create a repo and write its README",
-    "how will this README look on GitHub?"
+    "how will this README look on GitHub?",
+    "crea una página web para mi proyecto",
+    "hazme una landing con hero de profundidad"
   ],
   "no_debe_activar": [
     "escribe la documentación técnica completa de la API en docs/",
-    "crea una página web para mi proyecto",
     "haz un commit y sube los cambios",
     "arregla este bug en el código",
     "traduce este texto al inglés",

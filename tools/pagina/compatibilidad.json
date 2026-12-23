@@ -1,0 +1,12 @@
+{
+  "three": { "coincide": "Rollo de cinta 3D", "todas": "necesita Three.js", "react": "cargar solo en el navegador (useEffect)", "next": "componente cliente sin SSR" },
+  "gsap": { "coincide": "Menú desplegable de papel", "todas": "GSAP Draggable o pointer events", "react": "registrar y limpiar en useEffect", "next": "componente cliente" },
+  "lenis": { "coincide": "Marquee direccional", "todas": "Lenis opcional; basta comparar la posición del scroll", "react": "limpiar listeners", "next": "componente cliente" },
+  "vt": { "coincide": "Transiciones entre páginas", "html": "@view-transition como mejora; no en Firefox entre documentos", "react": "adaptar: document.startViewTransition al cambiar de vista", "next": "adaptar: la navegación es en cliente; usar startViewTransition" },
+  "almacen": { "coincide": "Sidebar colapsable", "next": "leer localStorage después de montar para no romper la hidratación" },
+  "tema": { "coincide": "Tema automático|Circle reveal|Sun/moon switch|Pull cord|Crossfade", "next": "aplicar el tema antes de hidratar para evitar parpadeo" },
+  "avif": { "coincide": "AVIF|srcset", "todas": "las variantes se generan antes de publicar", "next": "la exportación estática no optimiza imágenes: usar <picture>" },
+  "fuentes": { "coincide": "Parejas tipográficas", "next": "usar next/font" },
+  "css": { "coincide": "interpolate-size|Acordeón CSS|Select nativo|Header adhesivo|Textarea adaptable", "todas": "soporte desigual entre navegadores: dar respaldo" },
+  "precarga": { "coincide": "Precarga por intención", "react": "solo útil entre documentos; en vistas internas precargar el módulo", "next": "usar el prefetch de Link" }
+}

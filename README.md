@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-# SORENA README Skill
+# SORENA Skill
 
 Skill de diseño de documentación para GitHub. Entiende un proyecto, propone una estrategia de README, construye el apartado visual y muestra una vista previa fiel a GitHub antes de publicar. Sirve para el README de un repositorio y para el README del perfil personal.
 
@@ -64,7 +64,7 @@ tests/                pruebas del extractor, la marca, los recursos, la vista pr
 - **Personalizable:** la estrategia y el diseño nacen del proyecto o de la persona, no de una plantilla fija.
 - **Arte original intacto:** los iconos de Soi, Rena y Nagi no se redibujan.
 - **Las imágenes son tuyas:** el Skill no edita ni recolorea tus imágenes; las que faltan se piden en `RECURSOS-PENDIENTES.md`. Solo si lo pides o lo apruebas genera **activos propios** (tarjetas, insignias, portada, animación) en una carpeta dedicada, declarados como generados y sin tocar metadatos.
-- **Guiño discreto y declarado:** un icono pequeño, elegido o sorteado con semilla, solo en proyectos del titular y siempre informado (`references/marca-y-personajes.md`).
+- **Personajes opcionales:** los de SORENA, los tuyos o ninguno; siempre informado (`references/marca-y-personajes.md`).
 
 ## Enlaces directos
 
@@ -96,6 +96,14 @@ Cada carpeta de salida lleva `activos.json` (hash, tema, alt y fidelidad de cada
 
 SORENA = **SO**i + **RE**na + **NA**gi. Detalles de paleta y uso en [`identity/NOTA.md`](identity/NOTA.md).
 
+## Páginas y presentaciones
+
+```sh
+node tools/pagina/crear.mjs mi-web --titulo "Mi app" --efectos hero-profundidad,revelado
+node tools/pagina/serve.mjs mi-web
+node tools/pagina/auditar.mjs mi-web
+```
+
 ## Origen y licencia
 
-Se estudió Repo Design Kit solo como referencia de aprendizaje; no se copió código, plantillas ni assets. La licencia de este proyecto está pendiente de decisión. La de los personajes también: ver [`identity/LICENCIA-PERSONAJES.md`](identity/LICENCIA-PERSONAJES.md).
+Se estudió Repo Design Kit solo como referencia de aprendizaje; no se copió código, plantillas ni assets. La licencia de este proyecto está pendiente de decisión. Los personajes son de uso no comercial: ver [`identity/LICENCIA-PERSONAJES.md`](identity/LICENCIA-PERSONAJES.md).

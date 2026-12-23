@@ -3,10 +3,10 @@
     "version": "0.1.0",
     "esquema": 1
   },
-  "proyecto": "sorena-readme-skill",
+  "proyecto": "sorena-skill",
   "identidad": {
     "nombre": {
-      "valor": "sorena-readme-skill",
+      "valor": "sorena-skill",
       "estado": "inferido",
       "fuente": "nombre de la carpeta"
     }

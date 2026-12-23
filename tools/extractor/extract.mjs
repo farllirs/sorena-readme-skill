@@ -419,6 +419,49 @@ function detectarMarca(files, read) {
   };
 }
 
+// ---------- web y funciones ----------
+const EFECTOS_WEB = [
+  ['webgl', /getContext\(\s*['"](?:webgl2?|experimental-webgl)['"]/],
+  ['inclinación del teléfono', /deviceorientation/],
+  ['animaciones por scroll', /IntersectionObserver|animation-timeline\s*:/],
+  ['transiciones de página', /startViewTransition|@view-transition/],
+  ['escena 3D', /from\s+['"]three['"]|three(?:\.min)?\.js|preserve-3d/],
+  ['respeta movimiento reducido', /prefers-reduced-motion/],
+];
+function analizarWeb(files, read) {
+  const paginas = [], efectos = new Map();
+  const texto = s => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  for (const f of files) {
+    if (!/\.(html?|css|m?js|jsx|tsx|vue|svelte)$/i.test(f.rel) || /(^|\/)(tests?|__tests__)\//.test(f.rel)) continue;
+    const t = read(f.rel); if (t == null) continue;
+    for (const [n, re] of EFECTOS_WEB) if (re.test(t) && !efectos.has(n)) efectos.set(n, src(f.rel, t, re));
+    if (/\.html?$/i.test(f.rel)) paginas.push({
+      ruta: f.rel,
+      titulo: texto(t.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '') || null,
+      descripcion: t.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)/i)?.[1] || null,
+      secciones: [...t.matchAll(/<h[12][^>]*>([\s\S]*?)<\/h[12]>/gi)].map(x => texto(x[1])).filter(Boolean).slice(0, 20),
+    });
+  }
+  return { paginas: paginas.slice(0, 20), efectos: [...efectos].map(([efecto, fuente]) => ({ efecto, fuente })) };
+}
+function listarFunciones(files, read) {
+  const out = [];
+  for (const f of files) {
+    if (out.length >= 60) break;
+    if (!/\.(m?[jt]sx?|py)$/i.test(f.rel) || /(^|\/)(tests?|__tests__|examples?)\//.test(f.rel)) continue;
+    const t = read(f.rel); if (t == null) continue;
+    const lineas = t.split(/\r?\n/);
+    lineas.forEach((l, i) => {
+      const m = f.rel.endsWith('.py') ? l.match(/^(?:async\s+)?(?:def|class)\s+([A-Za-z]\w*)/)
+        : l.match(/^export\s+(?:default\s+)?(?:async\s+)?(?:function\*?|class|const)\s+([A-Za-z_$][\w$]*)/);
+      if (!m || out.length >= 60) return;
+      const previa = (lineas[i - 1] || '').match(/^\s*(?:\/\/|\/\*\*?|#)\s*(.+?)\s*(?:\*\/)?$/);
+      out.push({ nombre: m[1], fuente: `${f.rel}:${i + 1}`, ...(previa ? { comentario: previa[1].slice(0, 140) } : {}) });
+    });
+  }
+  return out;
+}
+
 // ---------- principal ----------
 export function extract(rootIn, options = {}) {
   const root = path.resolve(rootIn);
@@ -449,6 +492,11 @@ export function extract(rootIn, options = {}) {
   const tipos = [...new Map(m.tipos.map(t => [t.tipo, t])).values()].sort((a, b) => ORDEN.indexOf(a.tipo) - ORDEN.indexOf(b.tipo));
   const tipo = tipos.length ? { dominante: ev(tipos[0].tipo, 'inferido', tipos[0].fuente, tipos[0].razon), candidatos: tipos.map(t => ({ ...t, estado: 'inferido' })) }
     : { dominante: ev('sin determinar', 'desconocido', null, 'ninguna regla coincidió'), candidatos: [] };
+
+  const web = analizarWeb(files, read);
+  const funciones = listarFunciones(files, read);
+  if (web.paginas.some(p => /(^|\/)index\.html?$/i.test(p.ruta)) && !tipos.length)
+    tipo.dominante = ev('sitio o página web', 'inferido', web.paginas[0].ruta, 'hay un index.html y ninguna regla de mayor prioridad');
 
   // lenguajes por número de archivos
   const cuenta = {}; for (const f of files) { const l = LANG[path.extname(f.rel).toLowerCase()]; if (l) cuenta[l] = (cuenta[l] || 0) + 1; }
@@ -499,6 +547,9 @@ export function extract(rootIn, options = {}) {
     tecnologia: { lenguajes: ev(lenguajes, 'observado', 'extensiones de archivo', 'cuenta de archivos, no de líneas'), manifiestos: m.manifiestos, ...m.tecnologia },
     estructura: { carpetas: roles, entradas, archivos: files.length, carpetasContadas: dirs },
     documentacion: docs,
+    web,
+    funciones,
+    resumen: ev(`${tipo.dominante.valor}${proposito ? ': ' + proposito.valor : ''}`, 'inferido', proposito?.fuente || tipo.dominante.fuente, 'tipo detectado más propósito declarado'),
     automatizacion,
     recursosVisuales: visuales,
     preguntas,

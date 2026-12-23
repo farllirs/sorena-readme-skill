@@ -1,21 +1,25 @@
 {
-  "name": "sorena-readme-skill",
-  "version": "1.0.0",
+  "name": "sorena-skill",
+  "version": "2.0.0",
   "private": true,
-  "description": "Skill de diseño de README para GitHub: extrae, dirige lo visual, compone, previsualiza y valida.",
+  "description": "SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.",
   "scripts": {
     "test": "node --test tests/*/*.test.mjs",
     "preview": "node tools/preview/serve.mjs .",
     "auditor": "node tools/auditor/auditar.mjs .",
     "verificar": "node tools/recursos/verificar.mjs",
-    "activos": "node tools/activos/generar.mjs . --out assets"
+    "activos": "node tools/activos/generar.mjs . --out assets",
+    "pagina": "node tools/pagina/crear.mjs",
+    "pagina:ver": "node tools/pagina/serve.mjs",
+    "pagina:auditar": "node tools/pagina/auditar.mjs"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/farllirs/sorena-readme-skill.git"
+    "url": "git+https://github.com/farllirs/sorena-skill.git"
   },
-  "homepage": "https://github.com/farllirs/sorena-readme-skill#readme",
+  "homepage": "https://github.com/farllirs/sorena-skill#readme",
   "bugs": {
-    "url": "https://github.com/farllirs/sorena-readme-skill/issues"
-  }
+    "url": "https://github.com/farllirs/sorena-skill/issues"
+  },
+  "author": "farllirs (https://github.com/farllirs)"
 }

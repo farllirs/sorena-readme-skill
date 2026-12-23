@@ -37,7 +37,7 @@ export function verificar(raiz, regPath) {
   for (const ruta of reales) {
     const a = porRuta.get(ruta);
     const buf = fs.readFileSync(path.join(raiz, ruta));
-    const tiene = buf.includes('c2pa');
+    const tiene = (ruta.endsWith('.svg') ? buf.toString('utf8').replace(/xmlns:c2pa="[^"]*"/g, '') : buf).includes('c2pa'); // declarar el espacio de nombres no es una credencial
     if (tiene) r.conC2pa.push(ruta);
     if (!a) { r.noListadas.push(ruta); continue; }
     r.porEstado[a.estado] = (r.porEstado[a.estado] || 0) + 1;

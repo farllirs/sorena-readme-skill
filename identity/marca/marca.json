@@ -1,45 +1,60 @@
 {
   "esquema": 1,
   "estado": "borrador",
-  "nota": "Rutas relativas a esta carpeta. Los nombres de personaje vienen del brief original y están por confirmar. Las imágenes de esta carpeta son provisionales hasta que el titular aporte las suyas (ver RECURSOS-PENDIENTES.md).",
+  "nota": "Rutas relativas a esta carpeta. Iconos vigentes: copia exacta de farllirs/farllirs/personajes.",
   "iconos": {
     "soi": {
-      "personaje": "Soi Minasuki",
-      "nombre_estado": "por confirmar",
-      "alt": "Soi, personaje de SORENA",
+      "personaje": "Soi Karuse",
+      "nombre_estado": "confirmado",
+      "alt": "Soi Karuse, personaje de SORENA",
       "svg": {
-        "light": "svg/soi-light.svg",
-        "dark": "svg/soi-dark.svg"
+        "light": "../iconos/vigentes/soi.svg",
+        "dark": "../iconos/vigentes/soi.svg"
       },
       "png": {
-        "light": "png/soi-light-128.png",
-        "dark": "png/soi-dark-128.png"
+        "light": "../iconos/vigentes/soi.svg",
+        "dark": "../iconos/vigentes/soi.svg"
+      },
+      "subicono": {
+        "alt": "gato",
+        "light": "../iconos/vigentes/soi-sub.svg",
+        "dark": "../iconos/vigentes/soi-sub.svg"
       }
     },
     "rena": {
       "personaje": "Rena Akanabe",
-      "nombre_estado": "por confirmar",
-      "alt": "Rena, personaje de SORENA",
+      "nombre_estado": "confirmado",
+      "alt": "Rena Akanabe, personaje de SORENA",
       "svg": {
-        "light": "svg/rena-light.svg",
-        "dark": "svg/rena-dark.svg"
+        "light": "../iconos/vigentes/rena.svg",
+        "dark": "../iconos/vigentes/rena.svg"
       },
       "png": {
-        "light": "png/rena-light-128.png",
-        "dark": "png/rena-dark-128.png"
+        "light": "../iconos/vigentes/rena.svg",
+        "dark": "../iconos/vigentes/rena.svg"
+      },
+      "subicono": {
+        "alt": "calavera",
+        "light": "../iconos/vigentes/rena-sub.svg",
+        "dark": "../iconos/vigentes/rena-sub.svg"
       }
     },
     "nagi": {
-      "personaje": "Nagi Kurose",
-      "nombre_estado": "por confirmar",
-      "alt": "Nagi, personaje de SORENA",
+      "personaje": "Nagí Minasuki",
+      "nombre_estado": "confirmado",
+      "alt": "Nagí Minasuki, personaje de SORENA",
       "svg": {
-        "light": "svg/nagi-light.svg",
-        "dark": "svg/nagi-dark.svg"
+        "light": "../iconos/vigentes/nagi.svg",
+        "dark": "../iconos/vigentes/nagi.svg"
       },
       "png": {
-        "light": "png/nagi-light-128.png",
-        "dark": "png/nagi-dark-128.png"
+        "light": "../iconos/vigentes/nagi.svg",
+        "dark": "../iconos/vigentes/nagi.svg"
+      },
+      "subicono": {
+        "alt": "estrella",
+        "light": "../iconos/vigentes/nagi-sub.svg",
+        "dark": "../iconos/vigentes/nagi-sub.svg"
       }
     }
   },
@@ -55,12 +70,13 @@
     "estado": "confirmado"
   },
   "licencia": {
-    "estado": "pendiente",
+    "estado": "provisional",
     "archivo": "../LICENCIA-PERSONAJES.md",
-    "url": null,
-    "identificador": null
+    "url": "https://github.com/farllirs/farllirs/blob/main/personajes/LICENCIA-PERSONAJES.md",
+    "identificador": null,
+    "uso": "no-comercial"
   },
-  "terceros_permitidos": false,
+  "terceros_permitidos": true,
   "tamano_minimo_px": 40,
   "ancho_por_defecto_px": {
     "pie": 56,

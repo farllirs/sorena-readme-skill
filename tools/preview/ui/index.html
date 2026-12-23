@@ -22,6 +22,7 @@
         <select id="vista">
           <option value="repo">Repositorio</option>
           <option value="perfil">Perfil</option>
+          <option value="sitio">Web y multimedia</option>
         </select>
       </label>
       <label class="control"><span>Tema</span>
@@ -113,6 +114,15 @@
           </div>
         </div>
       </section>
+      <section id="vista-sitio" hidden aria-label="Web y multimedia">
+        <div class="sitio-barra">
+          <label class="control"><span>Página</span><select id="sitio-pagina"></select></label>
+          <label class="control"><span>Pantalla</span><select id="sitio-tamano"><option value="100%">Completa</option><option value="390px">Móvil</option><option value="820px">Tableta</option></select></label>
+        </div>
+        <p id="sitio-vacio" class="panel-nota" hidden>No hay páginas HTML. Para React o Next, arranca su servidor y usa --web.</p>
+        <iframe id="sitio-marco" title="Página del proyecto" sandbox="allow-scripts allow-same-origin allow-forms" hidden></iframe>
+        <div id="sitio-medios" class="sitio-medios"></div>
+      </section>
     </main>
 
     <aside class="lateral" aria-label="Fidelidad y comprobaciones">
@@ -174,5 +184,6 @@
   </footer>
 
   <script src="/ui/app.js"></script>
+  <script src="/ui/sitio.js"></script>
 </body>
 </html>

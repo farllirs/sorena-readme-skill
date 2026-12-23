@@ -12,7 +12,7 @@ Los agentes cargan al inicio solo el `name` y la `description` de cada Skill y l
 - Cubre también las frases en inglés más comunes.
 - Dice qué **no** es (documentación extensa, sitios web, commits), para reducir activaciones de más.
 - Límites de la especificación cumplidos: `name` de hasta 64 caracteres con minúsculas, números y guiones; `description` de hasta 1024 caracteres. Lo comprueba `tests/skill/skill.test.mjs`.
-- El `name` es `sorena-readme-skill` y **la carpeta de instalación debe llamarse igual**, porque la especificación lo exige.
+- El `name` es `sorena-skill` y **la carpeta de instalación debe llamarse igual**, porque la especificación lo exige.
 
 ## Lo que esto no garantiza
 
@@ -23,12 +23,12 @@ La activación la decide el agente; ninguna descripción asegura que se use siem
 Añade una línea a su archivo de instrucciones (`AGENTS.md`, `CLAUDE.md` o las preferencias del agente):
 
 ```text
-Cuando pida crear un repositorio, un README o un .md de GitHub, usa el skill sorena-readme-skill sin que yo lo nombre.
+Cuando pida crear un repositorio, un README o un .md de GitHub, usa el skill sorena-skill sin que yo lo nombre.
 ```
 
 ## Instalación
 
-Copia la carpeta `sorena-readme-skill` en la ruta de Skills de tu agente (por ejemplo `.claude/skills/` en Claude Code; otros agentes usan la suya). No hace falta instalar dependencias.
+Copia la carpeta `sorena-skill` en la ruta de Skills de tu agente (por ejemplo `.claude/skills/` en Claude Code; otros agentes usan la suya). No hace falta instalar dependencias.
 
 ## Medir y afinar
 

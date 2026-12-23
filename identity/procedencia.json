@@ -196,6 +196,48 @@
       "estado": "original",
       "copiaDe": "identity/iconos/originales/soi-blue.svg",
       "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/soi.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "976f1814984306f17a6c52228e5ea15c2155ab55667580d715ca50001e84c3e4"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/rena.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "ee77f15018711e895107708ff4124a6786f8bd2cdd7bcf8911edb5f30820d150"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/nagi.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "48a76a247b2e74181c162f034510e1bbfa1888c95eb25686338f67881fec910d"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/soi-sub.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "e28f731c244237e7f72b7d7eb55ab3d49bed02a2ad5c84d85f27e0b705362d78"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/rena-sub.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "81067fac741e5b4ee8e92c5567f3b947ac9237e2a6266b20c3fd7a80abfb5723"
+    },
+    {
+      "ruta": "identity/iconos/vigentes/nagi-sub.svg",
+      "autoria": "titular",
+      "tratamiento": "copia exacta de farllirs/farllirs",
+      "estado": "original",
+      "sha256": "d2923b4463aa9bce6bfd619f96a6c9158bda197c5d170bdd8a332d05e697f556"
     }
   ]
 }

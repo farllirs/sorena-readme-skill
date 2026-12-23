@@ -6,13 +6,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { extract, enlacesDeProyecto } from '../extractor/extract.mjs';
 import { renderMarkdown, VERSION } from './render.mjs';
 import { auditarTexto } from '../auditor/auditar.mjs';
 import { buscarEnProyecto } from './buscar.mjs';
 import { sugerenciasDeMotor } from './sugerencias.mjs';
 import { detectarMotor } from '../activos/motor.mjs';
+import { sitio, firma } from './sitio.mjs';
+import { crearServidor as crearServidorSitio } from '../pagina/serve.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const UI = path.join(DIR, 'ui');
@@ -28,7 +30,7 @@ const MIME = {
   '.webp': 'image/webp', '.avif': 'image/avif', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.woff': 'font/woff',
 };
 const mime = f => MIME[path.extname(f).toLowerCase()] || 'application/octet-stream';
-const UI_ARCHIVOS = new Set(['estilos.css', 'app.js']);
+const UI_ARCHIVOS = new Set(['estilos.css', 'app.js', 'sitio.js']);
 const CSP_HTML = [
   "default-src 'none'", "img-src 'self' data: https: http:", "style-src 'self'", "script-src 'self'",
   "connect-src 'self'", "font-src 'self'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'",
@@ -59,7 +61,7 @@ function rutaSegura(raiz, rel) {
   } catch { return null; }
 }
 
-export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 'repo', tema = 'claro', motor: motorForzado, motorOrigen } = {}) {
+export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 'repo', tema = 'claro', motor: motorForzado, motorOrigen, web } = {}) {
   const root = path.resolve(raiz || '.');
   if (!fs.existsSync(root) || !fs.statSync(root).isDirectory()) throw new Error(`No es una carpeta: ${raiz}`);
   if (!['repo', 'perfil'].includes(vista)) throw new Error(`Vista inválida: ${vista} (usa repo o perfil).`);
@@ -74,6 +76,10 @@ export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 're
   const proyectoVersion = brief.identidad.version?.valor || null;
   const enlaces = enlacesDeProyecto(brief);
   let promesaMotor = null;
+  if (web && !/^http:\/\/(127\.0\.0\.1|localhost):\d+(\/.*)?$/.test(web)) throw new Error('--web solo admite direcciones locales, por ejemplo http://127.0.0.1:5173');
+  // El código del proyecto se sirve en otro puerto: así no puede leer la API de la vista previa.
+  let origenSitio = null;
+  const servidorSitio = crearServidorSitio(root);
   const marcaDatos = {
     icono: marca.icono?.ruta || null,
     logo: marca.logo?.ruta || null,
@@ -115,7 +121,9 @@ export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 're
 
       if (ruta === '/' || ruta === '/index.html') {
         const html = fs.readFileSync(path.join(UI, 'index.html'), 'utf8');
-        return responder(res, 200, html, MIME['.html'], { 'Content-Security-Policy': CSP_HTML });
+        const local = `${origenSitio || ''} http://127.0.0.1:* http://localhost:*`;
+        const csp = `${CSP_HTML.replace("img-src 'self'", `img-src 'self' ${origenSitio || ''}`)}; media-src ${local}; frame-src ${local}`;
+        return responder(res, 200, html, MIME['.html'], { 'Content-Security-Policy': csp });
       }
 
       if (ruta.startsWith('/ui/')) {
@@ -147,6 +155,9 @@ export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 're
           vistas: ['repo', 'perfil'],
         });
       }
+
+      if (ruta === '/api/sitio') return json(res, 200, { ...sitio(root, readmeRel), origenSitio, web: web || null });
+      if (ruta === '/api/firma') return json(res, 200, { firma: firma(root) });
 
       if (ruta === '/api/enlaces') {
         return json(res, 200, enlaces);
@@ -208,6 +219,11 @@ export function crearServidor({ raiz, readme = 'README.md', usuario, vista = 're
     }
   });
 
+  servidor.on('listening', () => {
+    servidorSitio.listen(0, '127.0.0.1', () => { origenSitio = `http://127.0.0.1:${servidorSitio.address().port}`; });
+  });
+  servidor.on('close', () => { servidorSitio.closeAllConnections(); servidorSitio.close(); });
+
   servidor.sorena = { raiz: root, readme: readmeRel, proyecto: brief.proyecto, vista, tema };
   return servidor;
 }
@@ -223,11 +239,12 @@ function cli(argv) {
     else if (a === '--puerto') args.puerto = +argv[++i];
     else if (a === '--usuario') args.usuario = argv[++i];
     else if (a === '--motor') args.motor = argv[++i];
+    else if (a === '--web') args.web = argv[++i];
     else if (a === '-h' || a === '--help') args.help = true;
     else args._.push(a);
   }
   if (args.help || !args._.length) {
-    console.log('Uso: node serve.mjs <ruta-del-proyecto> [--readme README.md] [--vista repo|perfil] [--tema claro|oscuro] [--puerto 4173] [--usuario nombre] [--motor auto|ruta|paquete|ninguno]');
+    console.log('Uso: node serve.mjs <ruta-del-proyecto> [--readme README.md] [--vista repo|perfil] [--tema claro|oscuro] [--puerto 4173] [--usuario nombre] [--motor auto|ruta|paquete|ninguno] [--web http://127.0.0.1:5173]');
     return args.help ? 0 : 1;
   }
   const vista = args.vista || 'repo';
@@ -239,7 +256,7 @@ function cli(argv) {
   let servidor;
   const motor = args.motor === 'ninguno' ? null : undefined;
   const motorOrigen = args.motor && !['auto', 'ninguno'].includes(args.motor) ? args.motor : undefined;
-  try { servidor = crearServidor({ raiz: args._[0], readme: args.readme || 'README.md', usuario: args.usuario, vista, tema, motor, motorOrigen }); }
+  try { servidor = crearServidor({ raiz: args._[0], readme: args.readme || 'README.md', usuario: args.usuario, vista, tema, motor, motorOrigen, web: args.web }); }
   catch (e) { console.error('Error:', e.message); return 1; }
   servidor.on('error', e => { console.error('Error del servidor:', e.message); process.exitCode = 1; });
   servidor.listen(puerto, '127.0.0.1', () => {
@@ -252,4 +269,4 @@ function cli(argv) {
   return 0;
 }
 
-if (process.argv[1] && import.meta.url === `file://${path.resolve(process.argv[1])}`) process.exitCode = cli(process.argv.slice(2));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) process.exitCode = cli(process.argv.slice(2));

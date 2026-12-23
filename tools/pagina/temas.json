@@ -1,0 +1,80 @@
+{
+  "neutro": {
+    "claro": [
+      "#ffffff",
+      "#17181a",
+      "#3457d5"
+    ],
+    "oscuro": [
+      "#101113",
+      "#f1f2f4",
+      "#8ea6ff"
+    ],
+    "fuente": "system-ui, sans-serif"
+  },
+  "editorial": {
+    "claro": [
+      "#faf6ef",
+      "#1d1a16",
+      "#a3381f"
+    ],
+    "oscuro": [
+      "#17140f",
+      "#f4ede1",
+      "#ff8a65"
+    ],
+    "fuente": "Georgia, 'Times New Roman', serif"
+  },
+  "tecnico": {
+    "claro": [
+      "#f3f6f5",
+      "#0e1a17",
+      "#00795c"
+    ],
+    "oscuro": [
+      "#07100e",
+      "#d9f2ea",
+      "#3ddcb0"
+    ],
+    "fuente": "ui-monospace, Menlo, monospace"
+  },
+  "contraste": {
+    "claro": [
+      "#fffbe6",
+      "#000000",
+      "#c2185b"
+    ],
+    "oscuro": [
+      "#000000",
+      "#ffffff",
+      "#ffd600"
+    ],
+    "fuente": "'Arial Black', system-ui, sans-serif"
+  },
+  "pastel": {
+    "claro": [
+      "#fff5f8",
+      "#2b2330",
+      "#8a3fa0"
+    ],
+    "oscuro": [
+      "#1c1620",
+      "#f6eafa",
+      "#e3a6f5"
+    ],
+    "fuente": "'Trebuchet MS', system-ui, sans-serif"
+  },
+  "noche": {
+    "claro": [
+      "#eef0ff",
+      "#141633",
+      "#4b3fd1"
+    ],
+    "oscuro": [
+      "#0b0c1e",
+      "#e8e9ff",
+      "#9d94ff"
+    ],
+    "fuente": "system-ui, sans-serif"
+  }
+}
