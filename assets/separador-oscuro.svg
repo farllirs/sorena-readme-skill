@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-labelledby="titulo">
+  <title id="titulo">Separador: línea fina con tres puntos de color.</title>
+  <line x1="24" y1="12" x2="876" y2="12" stroke="#2B2E40" stroke-width="1"/>
+  <circle cx="430" cy="12" r="4" fill="#A8B8FF"/>
+  <circle cx="450" cy="12" r="4" fill="#FF86AE"/>
+  <circle cx="470" cy="12" r="4" fill="#FDC335"/>
+</svg>

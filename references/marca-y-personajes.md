@@ -13,7 +13,7 @@ Herramienta: `node tools/marca/elegir.mjs`. Configuración: `identity/marca/marc
 5. **Una sola marca por README.**
 6. **Alt text descriptivo** y variante clara/oscura (`<picture>` con `prefers-color-scheme`, método documentado).
 7. **Recursos dentro del proyecto.** Se copian a la carpeta del proyecto (por defecto `assets/sorena/`). No se enlazan desde otro repositorio ni servicio.
-8. **Arte intacto.** Los originales no se recolorean ni se redibujan. Las variantes oscuras y los PNG de esta carpeta son **provisionales** (los procesó Claude) hasta que el titular aporte los suyos: ver `RECURSOS-PENDIENTES.md`.
+8. **Arte intacto.** Los originales no se recolorean ni se redibujan. Todas las imágenes de esta carpeta son diseño del titular y están registradas en `identity/procedencia.json`: ver `RECURSOS-PENDIENTES.md`.
 9. **Activos generados.** Las piezas de `tools/activos/` (tarjetas, insignias, portada, animación) son complementos generados por el agente, no iconos ni arte de los personajes; no deben recortar, recolorear ni imitar los iconos originales. Si un activo generado incluye el guiño, sigue estas mismas reglas y se informa igual.
 10. **No confundir con la marca del proyecto.** El icono o logotipo propio que detecta el extractor (`recursosVisuales.marca`) pertenece al proyecto y se reutiliza tal cual, sin recolorear; el guiño de personajes es aparte, discreto y opcional. La vista previa muestra el icono o logo detectado en la cabecera cuando existe.
 

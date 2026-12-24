@@ -1,109 +1,126 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="identity/banner/png/sorena-banner-dark@2x.png">
-    <img alt="SORENA: colectivo de Soi, Rena y Nagi" src="identity/banner/png/sorena-banner-light@2x.png" width="100%">
+    <img alt="SORENA Skill v2: README, perfil, páginas y presentaciones; iconos de Soi Karuse, Rena Akanabe y Nagí Minasuki" src="identity/banner/png/sorena-banner-light@2x.png" width="100%">
   </picture>
 </p>
 
 # SORENA Skill
 
-Skill de diseño de documentación para GitHub. Entiende un proyecto, propone una estrategia de README, construye el apartado visual y muestra una vista previa fiel a GitHub antes de publicar. Sirve para el README de un repositorio y para el README del perfil personal.
+Diseña y construye README de repositorio, README de perfil, páginas web y presentaciones con la dirección visual que elijas: extrae evidencia del proyecto, propone una estrategia, compone el resultado, lo previsualiza y lo audita.
+
+`v2.0.0` · `MIT` · sin dependencias · probado con Node 22 y 26
 
 > [!NOTE]
-> **Estado: v1.0.** El **extractor** (`tools/extractor`), el **selector del guiño** (`tools/marca`), el **verificador de procedencia** (`tools/recursos`), la **vista previa estilo GitHub** (`tools/preview`), el subsistema de **estadísticas y activos generados** (`tools/activos`, con Minasuki Render para portada y animación) y el **auditor de README** (`tools/auditor`) ya funcionan. El modo perfil del extractor, la medición de activación y la prueba en un repositorio real de GitHub están pendientes.
+> **Estado: v2.0 en construcción.** Funcionan el extractor (`tools/extractor/`), el selector del guiño (`tools/marca/`), el verificador de procedencia (`tools/recursos/`), la vista previa (`tools/preview/`), los activos y estadísticas (`tools/activos/`), el auditor (`tools/auditor/`) y los modos de página y presentación (`tools/pagina/`). El catálogo de funciones sigue ampliándose; el modo `perfil` del extractor, la medición de activación y la prueba en un repositorio real de GitHub están pendientes.
 
-## Probarlo
+## Probarlo en un minuto
 
 ```bash
-node tools/extractor/extract.mjs <ruta-del-proyecto>
-node tools/preview/serve.mjs .            # http://127.0.0.1:4173
-node tools/preview/serve.mjs . --puerto 4174 --motor auto   # detecta Minasuki Render
-node tools/auditor/auditar.mjs .         # puntuación y hallazgos del README
+git clone https://github.com/farllirs/sorena-skill.git
+cd sorena-skill
+node tools/extractor/extract.mjs .     # lee el proyecto y escribe sorena-output/project-brief.json
+node tools/preview/serve.mjs .         # vista previa fiel a GitHub en http://127.0.0.1:4173
+node tools/auditor/auditar.mjs . --minimo 70
 node --test tests/*/*.test.mjs
-node tools/recursos/verificar.mjs
-
-# Estadísticas y activos generados (a petición; carpeta dedicada)
-node tools/activos/estadisticas.mjs <ruta> --json
-node tools/activos/generar.mjs <ruta> --out <ruta>/assets
-node tools/activos/verificar.mjs <ruta>/assets
 ```
 
-No instala nada (cero dependencias). Probado con Node 22 y 26; Node 18 o 20 no se han probado.
+Todos los comandos usan Node sin instalar paquetes. Los scripts equivalentes están en `package.json` (`npm test`, `npm run preview`, `npm run auditor`, `npm run verificar`).
 
-## Qué hace
+## Cómo trabaja
 
-1. **Extrae** del proyecto qué es, para qué sirve, cómo está organizado y qué marca o icono propio ya existe para reutilizarlo tal cual.
-2. **Sugiere** una estructura de README según el tipo de proyecto y la evidencia encontrada.
-3. **Diseña** la parte visual: banner, tokens de color claro/oscuro, diagramas, separadores.
-4. **Cuenta y genera** estadísticas del proyecto y activos propios en una carpeta dedicada cuando se piden: tarjeta de cifras, barras de lenguajes, insignias, separadores y, con Minasuki Render, portada y animación. La versión y la licencia del proyecto se leen de `package.json`, `pyproject.toml` o `Cargo.toml`.
-5. **Previsualiza** el resultado en una página local que imita la interfaz de GitHub (vistas de repositorio y de perfil), muestra la marca y la versión detectadas, enlaza al repositorio y a la última versión del manifiesto, busca en el README, los archivos y la auditoría, propone comandos para crear tarjetas, imágenes o animaciones (con Minasuki Render si está instalado) y etiqueta la fidelidad de cada función.
-6. **Valida y audita** que lo que se ve en la vista previa existe de verdad en GitHub, y mide el README (claridad, prueba, estructura, accesibilidad, portabilidad, higiene y SVG referenciados) sin modificarlo.
+1. **Extrae** tipos, propósito, estructura, cifras y marca propia sin modificar el proyecto; completa lo que el extractor marca como `desconocido`.
+2. **Propone** una estrategia de README según el tipo de proyecto y el público, antes de diseñar.
+3. **Dirige lo visual**: tokens claro/oscuro, banner, diagramas y separadores con la identidad que elijas (SORENA, tus personajes o ninguno).
+4. **Construye** Markdown válido para GitHub y **previsualiza** con `tools/preview/`: vistas de repositorio y de perfil, búsqueda, panel de auditoría y etiqueta de fidelidad por función.
+5. **Cuenta y genera** activos propios en `assets/` a petición: tarjeta de cifras, barras de lenguajes, separadores, cabeceras, portada y animación (esta última, *sin verificar* dentro de GitHub).
+6. **Audita** claridad, prueba, estructura, accesibilidad, portabilidad, higiene y SVG referenciados sin tocar el README.
 
-## Estructura
-
-```text
-SKILL.md              entrada del Skill (borrador)
-references/           guías que el agente carga según la fase
-tools/extractor/      extractor de información y estructura (implementado, sin dependencias)
-tools/auditor/        auditoría del README: puntuación, hallazgos y SVG referenciados (implementado)
-tools/preview/        vista previa local estilo GitHub (implementada, sin dependencias; incluye el panel de auditoría)
-tools/activos/        estadísticas, generador de activos SVG/HTML y adaptador del motor (implementado)
-  README.md           guía de recetas, opciones, manifiesto y motor
-identity/             banner, iconos originales, marcas individuales, procedencia y fuente del generador
-docs/                 activación del Skill (`ACTIVACION.md`)
-RECURSOS-PENDIENTES.md  imágenes que el titular debe aportar
-tools/marca/          selector del guiño con los iconos (implementado)
-tools/recursos/       verificador de procedencia de imágenes (implementado)
-tests/                pruebas del extractor, la marca, los recursos, la vista previa, los activos y el formato del Skill
-```
-
-## Principios
-
-- **Fiel a GitHub:** cada función se marca como documentada, afirmada por terceros o sin verificar.
-- **Sin inventar:** el agente no afirma capacidades, versiones ni cifras que el proyecto no demuestre.
-- **Personalizable:** la estrategia y el diseño nacen del proyecto o de la persona, no de una plantilla fija.
-- **Arte original intacto:** los iconos de Soi, Rena y Nagi no se redibujan.
-- **Las imágenes son tuyas:** el Skill no edita ni recolorea tus imágenes; las que faltan se piden en `RECURSOS-PENDIENTES.md`. Solo si lo pides o lo apruebas genera **activos propios** (tarjetas, insignias, portada, animación) en una carpeta dedicada, declarados como generados y sin tocar metadatos.
-- **Personajes opcionales:** los de SORENA, los tuyos o ninguno; siempre informado (`references/marca-y-personajes.md`).
-
-## Enlaces directos
-
-- **Repositorio:** [farllirs/sorena-readme-skill](https://github.com/farllirs/sorena-readme-skill)
-- **Última versión:** [releases/latest](https://github.com/farllirs/sorena-readme-skill/releases/latest)
-- **Versión actual (v1.0.0):** [releases/tag/v1.0.0](https://github.com/farllirs/sorena-readme-skill/releases/tag/v1.0.0)
-- **Incidencias:** [issues](https://github.com/farllirs/sorena-readme-skill/issues)
-
-Las URLs están declaradas en `package.json` (`repository`, `homepage`, `bugs`); la vista previa las deriva de ahí y marca su fuente. Comprobación sin autenticación el 2026-12-20: el repositorio remoto aún responde 404, así que los enlaces se activan cuando el Señor lo publique.
-
-## Estadísticas y activos visuales
-
-`tools/activos/` cuenta el proyecto (archivos, líneas de código, lenguajes, casos de prueba, README, dependencias, commits) sin modificarlo y crea archivos **individuales** en `assets/` por defecto:
-
-| Receta | Tipo | Qué produce |
-|---|---|---|
-| `stats` | SVG nativo | Tarjeta de cifras del proyecto, claro y oscuro |
-| `lenguajes` | SVG nativo | Barra apilada por bytes con leyenda |
-| `insignias` | SVG nativo | Una insignia por cifra (archivos, líneas, pruebas, versión, licencia) cuando el dato existe |
-| `separador` | SVG nativo | Filete con los tres acentos de la paleta |
-| `cabecera` | SVG nativo | Cabecera de sección (título y subtítulo) sobre canvas de 1200 unidades; `--titulo` y `--subtitulo` |
-| `hero` | Motor (Minasuki Render) | Portada PNG/WebP/JPEG con nombre, propósito y cifras |
-| `animacion` | Motor (Minasuki Render) | GIF, APNG o SVG animado con los puntos de la marca |
-| `personalizado` | Motor | Cualquier plantilla HTML propia renderizada a imagen (`--html`) |
-
-Cada carpeta de salida lleva `activos.json` (hash, tema, alt y fidelidad de cada archivo) y `activos.md` (fragmentos listos para el README), y se comprueba con `node tools/activos/verificar.mjs`. La paleta es personalizable con `--tokens` y los temas incluidos comprueban contraste. Detalles, opciones y la interfaz del motor en [`tools/activos/README.md`](tools/activos/README.md). La animación dentro de un README de GitHub sigue **sin verificar**; no se promete.
-
-## Identidad
-
-SORENA = **SO**i + **RE**na + **NA**gi. Detalles de paleta y uso en [`identity/NOTA.md`](identity/NOTA.md).
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/separador-oscuro.svg">
+    <img alt="Separador: línea fina con los tres acentos de la paleta SORENA v2" src="assets/separador-claro.svg" width="100%">
+  </picture>
+</p>
 
 ## Páginas y presentaciones
 
-```sh
-node tools/pagina/crear.mjs mi-web --titulo "Mi app" --efectos hero-profundidad,revelado
+Además del Markdown, el modo `pagina` y `presentacion` crea bases web con hero, secciones y efectos (mapa de profundidad, parallax, animaciones por scroll):
+
+```bash
+node tools/pagina/crear.mjs mi-web --titulo "Mi proyecto" --modo pagina --efectos hero-profundidad,revelado
 node tools/pagina/serve.mjs mi-web
 node tools/pagina/auditar.mjs mi-web
 ```
 
-## Origen y licencia
+Las decisiones de tecnología y estilo se guían en [`references/preguntas-y-tecnologias.md`](references/preguntas-y-tecnologias.md), las funciones y su estado en [`references/catalogo-funciones.md`](references/catalogo-funciones.md) y [`references/fichas-funciones.md`](references/fichas-funciones.md), y cada elección se comprueba con `tools/pagina/plan.mjs`. Las páginas creadas llevan `<meta name="generator">` con el crédito de la herramienta, desactivable con `--sin-firma`.
 
-Se estudió Repo Design Kit solo como referencia de aprendizaje; no se copió código, plantillas ni assets. La licencia de este proyecto está pendiente de decisión. Los personajes son de uso no comercial: ver [`identity/LICENCIA-PERSONAJES.md`](identity/LICENCIA-PERSONAJES.md).
+## Prueba visual de la vista previa
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-oscuro.png">
+    <img alt="Portada de sorena-skill v2.0.0 con el propósito del proyecto y sus cifras" src="assets/hero-claro.png" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-oscuro.svg">
+    <img alt="Tarjeta de estadísticas de sorena-skill: archivos, líneas de código, lenguajes y casos de prueba" src="assets/stats-claro.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lenguajes-oscuro.svg">
+    <img alt="Distribución de lenguajes de sorena-skill por bytes" src="assets/lenguajes-claro.svg" width="100%">
+  </picture>
+</p>
+
+Los activos de `assets/` se generan con `node tools/activos/generar.mjs . --out assets --tokens identity/paleta.json`, llevan `activos.json` (hash, tema, alt y fidelidad) y se comprueban con `node tools/activos/verificar.mjs assets`. La animación se entrega como activo local: **su soporte en GitHub no está verificado** y no se promete dentro del README.
+
+## Estructura del repositorio
+
+```text
+SKILL.md                 entrada del Skill
+references/              guías por fase y matriz de compatibilidad de GitHub
+tools/extractor/         extracción de información, estructura, resumen y funciones
+tools/preview/           vista previa local estilo GitHub y de web/multimedia
+tools/pagina/            creador, vista previa y auditor de páginas y presentaciones
+tools/activos/           estadísticas y generador de activos en assets/
+tools/auditor/           puntuación y hallazgos del README
+tools/marca/             selector del guiño con iconos propios o de SORENA
+tools/recursos/          verificador de procedencia de imágenes
+identity/                banner v2, paleta, iconos vigentes y originales, procedencia
+assets/                  activos generados con su manifiesto activos.json
+docs/ACTIVACION.md       cómo activar el Skill en tu agente
+RECURSOS-PENDIENTES.md   estado de las imágenes del proyecto
+tests/                   pruebas de todos los subsistemas
+```
+
+## Principios
+
+- **Fiel a GitHub:** cada función se etiqueta como *documentada*, *afirmación de terceros* o *sin verificar* en [`references/github-markdown.md`](references/github-markdown.md).
+- **Sin inventar:** el agente no afirma capacidades, versiones ni cifras que el proyecto no demuestre.
+- **Personalizable:** la estrategia y el diseño nacen del proyecto o de la persona, no de una plantilla fija.
+- **El arte es del titular:** los iconos originales y vigentes no se redibujan; las imágenes del proyecto son diseño de `farllirs` y se registran por hash en [`identity/procedencia.json`](identity/procedencia.json).
+
+## Enlaces y licencia
+
+- **Repositorio:** [farllirs/sorena-skill](https://github.com/farllirs/sorena-skill)
+- **Última versión publicada:** [releases/latest](https://github.com/farllirs/sorena-skill/releases/latest)
+- **Incidencias:** [issues](https://github.com/farllirs/sorena-skill/issues)
+- **Código:** [MIT](LICENSE) · **Personajes:** uso no comercial, ver [`identity/LICENCIA-PERSONAJES.md`](identity/LICENCIA-PERSONAJES.md)
+- **Identidad y paleta:** [`identity/NOTA.md`](identity/NOTA.md)
+
+Las URLs del repositorio se declaran en `package.json` y la vista previa las deriva de ahí.
+
+<p align="center">
+  <img src="identity/iconos/vigentes/soi.svg" width="56" alt="Soi Karuse, personaje de SORENA">
+  &nbsp;&nbsp;&nbsp;
+  <img src="identity/iconos/vigentes/rena.svg" width="56" alt="Rena Akanabe, personaje de SORENA">
+  &nbsp;&nbsp;&nbsp;
+  <img src="identity/iconos/vigentes/nagi.svg" width="56" alt="Nagí Minasuki, personaje de SORENA">
+</p>
+<p align="center"><sub>SOI · RENA · NAGÍ — diseño de identidad de farllirs</sub></p>

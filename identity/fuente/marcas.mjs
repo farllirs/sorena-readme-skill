@@ -3,7 +3,7 @@
 // Uso: node marcas.mjs     (rutas configurables con MR_ROOT para resvg y REPO para este repositorio)
 import fs from 'node:fs';
 import path from 'node:path';
-const ROOT = process.env.MR_ROOT || '/home/claude/work/minasuki-render-1.1.1';
+const ROOT = process.env.MR_ROOT || (process.env.HOME + '/Minasuki Render');
 const REPO = process.env.REPO || path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const { Resvg, initWasm } = await import('@resvg/resvg-wasm');
 await initWasm(fs.readFileSync(ROOT + '/node_modules/@resvg/resvg-wasm/index_bg.wasm'));

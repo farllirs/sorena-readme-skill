@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="titulo">
+  <title id="titulo">Cabecera de sección: sorena-skill. SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.</title>
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="24" fill="#FDFBF7" stroke="#D9D3C6"/>
+  <circle cx="52" cy="44" r="5" fill="#163ED1"/>
+  <circle cx="68" cy="44" r="5" fill="#BD0F53"/>
+  <circle cx="84" cy="44" r="5" fill="#B36B00"/>
+  <text x="52" y="96" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#12103B">sorena-skill</text>
+  <text x="52" y="134" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="#6A6878">SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.</text>
+  <line x1="52" y1="158" x2="1148" y2="158" stroke="#D9D3C6" stroke-width="1"/>
+</svg>

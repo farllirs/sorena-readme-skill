@@ -1,0 +1,22 @@
+{
+  "nombre": "SORENA v2",
+  "nota": "Los acentos parten de los colores reales de los iconos vigentes: Soi #163ED1, Rena #BD0F53, Nagí #FDC335.",
+  "claro": {
+    "fondo": "#F5F2EB",
+    "tarjeta": "#FDFBF7",
+    "linea": "#D9D3C6",
+    "tinta": "#12103B",
+    "tenue": "#6A6878",
+    "acentos": ["#163ED1", "#BD0F53", "#B36B00"],
+    "grafica": ["#163ED1", "#BD0F53", "#B36B00", "#0F766E", "#7C3AED"]
+  },
+  "oscuro": {
+    "fondo": "#0D0E14",
+    "tarjeta": "#171926",
+    "linea": "#2B2E40",
+    "tinta": "#F2EFE8",
+    "tenue": "#9497AB",
+    "acentos": ["#A8B8FF", "#FF86AE", "#FDC335"],
+    "grafica": ["#8EA2FF", "#F26B9B", "#FDC335", "#3FB950", "#A78BFA"]
+  }
+}

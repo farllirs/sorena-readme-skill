@@ -1,16 +1,17 @@
-# Banner de identidad — colectivo Soi · Rena · Nagi
-
-## Nombre propuesto (provisional)
-**SORENA** = **SO**i + **RE**na + **NA**gi. Es una propuesta, no una decisión: el nombre sigue editable
-(`node fuente/build.mjs NOMBRE "DESCRIPTOR"`). La comparación de los cinco candidatos está en
-`banner/png/exploracion-nombres.png`. No se verificó disponibilidad del nombre ni de marcas.
+# Banner e identidad visual — SORENA Skill v2
 
 ## Concepto
-Cada sílaba del nombre toma el color de su personaje y el orden de los iconos sigue ese orden
-(SO → Soi, RE → Rena, NA → Nagi), así el nombre y los iconos se leen como una sola pieza.
-Los iconos son los SVG originales sin redibujar, sobre tarjetas con la misma presencia cada uno.
 
-## Paleta
+**SORENA** = **SO**i + **RE**na + **NA**gi. El nombre, los colores de sus sílabas y los iconos se leen como una sola pieza: SO → Soi Karuse, RE → Rena Akanabe, NA → Nagí Minasuki.
+
+La composición v2 refleja el alcance ampliado del Skill en la cabecera: **README · Perfil · Páginas · Presentaciones**. Cada tarjeta muestra el icono vigente del personaje y, en la esquina inferior derecha, su subícono discreto (gato, calavera o estrella).
+
+Los iconos vigentes proceden de `farllirs/farllirs/personajes` y se usan tal cual, sin redibujarlos. Los originales de `iconos/originales/` se conservan intactos.
+
+## Paleta v2
+
+Los acentos parten de los colores reales de los iconos vigentes, con variantes de mayor contraste para texto y para fondo oscuro. Definición completa en [`paleta.json`](paleta.json).
+
 | Uso | Claro | Oscuro |
 |---|---|---|
 | Fondo | `#F5F2EB` | `#0D0E14` |
@@ -18,38 +19,32 @@ Los iconos son los SVG originales sin redibujar, sobre tarjetas con la misma pre
 | Líneas | `#D9D3C6` | `#2B2E40` |
 | Texto / tinta | `#12103B` | `#F2EFE8` |
 | Texto secundario | `#6A6878` | `#9497AB` |
-| Icono Soi | `#12103B` (original) | `#A7A5F4` (alternativo) |
-| Icono Rena | `#C41E3A` (original) | `#E8506A` (alternativo) |
-| Icono Nagi | `#F59E0B` (original) | `#F59E0B` (original) |
-| Sílabas del nombre | SO `#12103B`, RE `#C41E3A`, NA `#CC6C04` | SO `#B9B7F7`, RE `#EE6A82`, NA `#F5A524` |
-
-El azul original de Soi desaparece sobre fondo oscuro, por eso la variante oscura usa un tono alternativo
-más claro; la silueta no cambia. El ámbar del texto sobre claro es más profundo que el del icono para mantener contraste.
+| Icono Soi | `#163ED1` | `#8EA2FF` |
+| Icono Rena | `#BD0F53` | `#F26B9B` |
+| Icono Nagí | `#FDC335` | `#FDC335` |
+| Sílabas del nombre | SO `#163ED1`, RE `#BD0F53`, NA `#B36B00` | SO `#A8B8FF`, RE `#FF86AE`, NA `#FDC335` |
 
 ## Entregables
-- `banner/svg/sorena-banner-light.svg`, `banner/svg/sorena-banner-dark.svg`: vectoriales editables (1600×560, texto convertido a trazados).
+
+- `banner/svg/sorena-banner-light.svg`, `banner/svg/sorena-banner-dark.svg`: vectoriales editables (1600×560, texto de marca convertido a trazados).
 - `banner/png/sorena-banner-light.png`, `banner/png/sorena-banner-dark.png`: 1600×560.
 - `banner/png/sorena-banner-light@2x.png`, `banner/png/sorena-banner-dark@2x.png`: 3200×1120.
-- `banner/svg/exploracion-nombres.svg` y `banner/png/exploracion-nombres.png`: comparación de nombres.
-- `iconos/dark/*-dark.svg`: copias nuevas de los iconos con el tono oscuro. Los tres SVG originales no se modificaron.
-- `fuente/build.mjs`, `fuente/board.mjs` (rutas configurables con las variables `MR_ROOT`, `ASSETS` y `OUT`; los valores por defecto son los del entorno de creación): generador del banner (sin relación con el Skill).
+- `fuente/banner-v2.mjs`: generador reproducible del banner v2 (lee `iconos/vigentes/` y `paleta.json`; requiere `MR_ROOT` o `~/Minasuki Render`).
+- `fuente/build.mjs`, `fuente/board.mjs`: generador de la composición anterior.
 
 ## Tipografía
-Noto Serif Bold (nombre) y JetBrains Mono (etiquetas), ambas SIL OFL 1.1, incluidas en minasuki-render.
+
+Noto Serif Bold (nombre) y JetBrains Mono (etiquetas), ambas SIL OFL 1.1, incluidas en Minasuki Render. El texto de marca está convertido a trazados: el SVG no depende de fuentes web.
 
 ## Uso en GitHub (claro/oscuro automático)
+
 ```html
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="identity/banner/png/sorena-banner-dark@2x.png">
-  <img alt="SORENA" src="identity/banner/png/sorena-banner-light@2x.png" width="100%">
+  <img alt="SORENA Skill v2: README, perfil, páginas y presentaciones; iconos de Soi Karuse, Rena Akanabe y Nagí Minasuki" src="identity/banner/png/sorena-banner-light@2x.png" width="100%">
 </picture>
 ```
 
+## Procedencia
 
-## Ubicación en este repositorio
-
-Los tres SVG originales están en `iconos/originales/` y no se modifican. Los PNG y SVG del banner están en `banner/`.
-
-## Metadatos de procedencia
-
-Los archivos de imagen que se entregan a través de la carpeta de salida reciben automáticamente credenciales de contenido C2PA de Anthropic ("Claude provided this file at the request of a user and may have created or modified the file contents"). No los añade el generador. Las fuentes de este repositorio se regeneran limpias desde los originales; si copias archivos desde la carpeta de salida, esos metadatos viajan con ellos. Los tres SVG de `iconos/originales/` son los entregados por el titular y no se tocan.
+Todos los archivos de imagen del repositorio son diseño del titular y están registrados por hash en [`procedencia.json`](procedencia.json), con 0 credenciales C2PA.

@@ -20,7 +20,7 @@ La activación la decide el agente; ninguna descripción asegura que se use siem
 
 ## Si algún agente no lo toma
 
-Añade una línea a su archivo de instrucciones (`AGENTS.md`, `CLAUDE.md` o las preferencias del agente):
+Añade una línea a su archivo de instrucciones (`AGENTS.md` o las preferencias del agente):
 
 ```text
 Cuando pida crear un repositorio, un README o un .md de GitHub, usa el skill sorena-skill sin que yo lo nombre.
@@ -28,7 +28,7 @@ Cuando pida crear un repositorio, un README o un .md de GitHub, usa el skill sor
 
 ## Instalación
 
-Copia la carpeta `sorena-skill` en la ruta de Skills de tu agente (por ejemplo `.claude/skills/` en Claude Code; otros agentes usan la suya). No hace falta instalar dependencias.
+Copia o enlaza la carpeta `sorena-skill` en la ruta de Skills de tu agente (por ejemplo `~/.agents/skills/sorena-skill`; otros agentes usan la suya). No hace falta instalar dependencias.
 
 ## Medir y afinar
 

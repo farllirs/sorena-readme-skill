@@ -1,0 +1,241 @@
+{
+  "esquema": 1,
+  "comando": "node tools/activos/generar.mjs <proyecto> --recetas stats,lenguajes,separador,cabecera,hero,animacion --out assets --tokens identity/paleta.json --motor /data/data/com.termux/files/home/Minasuki Render",
+  "proyecto": "sorena-skill",
+  "generador": {
+    "herramienta": "sorena-activos",
+    "version": "0.3.0"
+  },
+  "generado_en": "2026-12-24",
+  "paleta": {
+    "nombre": "SORENA v2"
+  },
+  "motor": {
+    "nombre": "minasuki-render",
+    "version": "1.2.2",
+    "via": "/data/data/com.termux/files/home/Minasuki Render"
+  },
+  "estadisticas": {
+    "version": "2.0.0",
+    "licencia": "MIT",
+    "archivos": 132,
+    "bytes": 2464326,
+    "lineas": 6892,
+    "lenguajes": [
+      {
+        "nombre": "JavaScript",
+        "porcentaje": 91,
+        "bytes": 341007,
+        "archivos": 46
+      },
+      {
+        "nombre": "CSS",
+        "porcentaje": 6.4,
+        "bytes": 24051,
+        "archivos": 1
+      },
+      {
+        "nombre": "HTML",
+        "porcentaje": 2.5,
+        "bytes": 9531,
+        "archivos": 1
+      }
+    ],
+    "pruebas": 148,
+    "readme": {
+      "ruta": "README.md",
+      "lineas": 109,
+      "palabras": 1029,
+      "secciones": 11,
+      "imagenes": 1,
+      "enlaces": 7
+    },
+    "git": {
+      "disponible": true,
+      "commits": 3,
+      "rama": "main",
+      "ultimoCommit": "2026-12-23",
+      "fuente": "git (solo lectura)"
+    },
+    "fuentes": {
+      "conteo": "recorrido de archivos; excluye .git, node_modules, dist, build, coverage y similares",
+      "lenguajes": "extensión de archivo; porcentaje por bytes",
+      "lineas": "líneas de archivos de texto de hasta 512 kB; Markdown y texto van a documentación",
+      "pruebas": "archivos *.test.*, *.spec.*, test_*.py, *_test.go, Test.java; casos por test( e it( u homólogos",
+      "readme": "README.md en la raíz"
+    }
+  },
+  "recetas": [
+    "animacion",
+    "cabecera",
+    "hero",
+    "lenguajes",
+    "separador",
+    "stats"
+  ],
+  "archivos": [
+    {
+      "ruta": "animacion-claro.gif",
+      "receta": "animacion",
+      "formato": "gif",
+      "tema": "claro",
+      "ancho": 960,
+      "alto": 260,
+      "bytes": 211098,
+      "sha256": "c19f21f7d348be439b40ddeff2c0b99c2ca5de8e31352223d51d0b9cb3b0211c",
+      "alt": "Animación de sorena-skill con tres puntos de color que palpitan y el texto sorena-skill. Cifras: 132 archivos y 6.892 líneas de código.",
+      "descripcion": "Banner animado con puntos que palpitan; GIF, APNG o SVG animado.",
+      "fidelidad": "sin verificar",
+      "nota": "La animación en README de GitHub no se verificó (tarea E).",
+      "motor": "minasuki-render 1.2.2"
+    },
+    {
+      "ruta": "animacion-oscuro.gif",
+      "receta": "animacion",
+      "formato": "gif",
+      "tema": "oscuro",
+      "ancho": 960,
+      "alto": 260,
+      "bytes": 254221,
+      "sha256": "bcfbf223d47c5635891f9f47eb35237a374e8383168227cee2ffbedee17a2224",
+      "alt": "Animación de sorena-skill con tres puntos de color que palpitan y el texto sorena-skill. Cifras: 132 archivos y 6.892 líneas de código.",
+      "descripcion": "Banner animado con puntos que palpitan; GIF, APNG o SVG animado.",
+      "fidelidad": "sin verificar",
+      "nota": "La animación en README de GitHub no se verificó (tarea E).",
+      "motor": "minasuki-render 1.2.2"
+    },
+    {
+      "ruta": "cabecera-claro.svg",
+      "receta": "cabecera",
+      "formato": "svg",
+      "tema": "claro",
+      "ancho": 1200,
+      "alto": 180,
+      "bytes": 1027,
+      "sha256": "e24c2c46a242f12b2f63ff5d3bcc352bbdd013287023fa3b794e368d2a77db80",
+      "alt": "Cabecera de sección: sorena-skill. SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.",
+      "descripcion": "Título y subtítulo sobre canvas de 1200 unidades, listo para encabezar una sección del README.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "cabecera-oscuro.svg",
+      "receta": "cabecera",
+      "formato": "svg",
+      "tema": "oscuro",
+      "ancho": 1200,
+      "alto": 180,
+      "bytes": 1027,
+      "sha256": "612cdb970d33638cd67b8b0aa0e443a1ad12d21ba6e8f8088070a6f2ba29ab75",
+      "alt": "Cabecera de sección: sorena-skill. SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.",
+      "descripcion": "Título y subtítulo sobre canvas de 1200 unidades, listo para encabezar una sección del README.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "hero-claro.png",
+      "receta": "hero",
+      "formato": "png",
+      "tema": "claro",
+      "ancho": 1200,
+      "alto": 420,
+      "bytes": 36065,
+      "sha256": "70bc1d04b5fb4a9e44f891b81a0cef0699c0aac94668c14ab004c48dcbf411ae",
+      "alt": "Portada de sorena-skill (v2.0.0): SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.. Cifras: 132 archivos, 6.892 líneas de código, 148 casos de prueba.",
+      "descripcion": "Tarjeta grande con nombre, propósito y cifras; la rasteriza el motor.",
+      "fidelidad": "documentada",
+      "motor": "minasuki-render 1.2.2"
+    },
+    {
+      "ruta": "hero-oscuro.png",
+      "receta": "hero",
+      "formato": "png",
+      "tema": "oscuro",
+      "ancho": 1200,
+      "alto": 420,
+      "bytes": 37779,
+      "sha256": "079551118ab3c62e8bea1c3f7e895c18fe6db7b6ed8e93599f6b8ca8f8525c1b",
+      "alt": "Portada de sorena-skill (v2.0.0): SORENA Skill: README, perfil, páginas web y presentaciones; extrae, propone, previsualiza y audita.. Cifras: 132 archivos, 6.892 líneas de código, 148 casos de prueba.",
+      "descripcion": "Tarjeta grande con nombre, propósito y cifras; la rasteriza el motor.",
+      "fidelidad": "documentada",
+      "motor": "minasuki-render 1.2.2"
+    },
+    {
+      "ruta": "lenguajes-claro.svg",
+      "receta": "lenguajes",
+      "formato": "svg",
+      "tema": "claro",
+      "ancho": 860,
+      "alto": 220,
+      "bytes": 2585,
+      "sha256": "32b4d384f37d0f3d43d052d8ba6ab129c8c60c970c50675f48b682faaf377409",
+      "alt": "Distribución de lenguajes de sorena-skill por bytes: JavaScript 91 %, CSS 6.4 %, HTML 2.5 %.",
+      "descripcion": "Barra apilada por bytes y leyenda con los seis lenguajes principales.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "lenguajes-oscuro.svg",
+      "receta": "lenguajes",
+      "formato": "svg",
+      "tema": "oscuro",
+      "ancho": 860,
+      "alto": 220,
+      "bytes": 2585,
+      "sha256": "0c74bc8e4520aa18cf260e154fe5423812983cddb84bfb0a959857f8d09e2360",
+      "alt": "Distribución de lenguajes de sorena-skill por bytes: JavaScript 91 %, CSS 6.4 %, HTML 2.5 %.",
+      "descripcion": "Barra apilada por bytes y leyenda con los seis lenguajes principales.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "separador-claro.svg",
+      "receta": "separador",
+      "formato": "svg",
+      "tema": "claro",
+      "ancho": 900,
+      "alto": 24,
+      "bytes": 434,
+      "sha256": "5c2c77a16190d7c43b1544ce08551116288b4b578440a93c8a7ec6e057881a81",
+      "alt": "Separador: línea fina con tres puntos de color.",
+      "descripcion": "Línea fina con los tres acentos de la paleta.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "separador-oscuro.svg",
+      "receta": "separador",
+      "formato": "svg",
+      "tema": "oscuro",
+      "ancho": 900,
+      "alto": 24,
+      "bytes": 434,
+      "sha256": "233be65bcd101a42ef02c16dfacdc3781b0d798c891278d9ca858786c1a8239c",
+      "alt": "Separador: línea fina con tres puntos de color.",
+      "descripcion": "Línea fina con los tres acentos de la paleta.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "stats-claro.svg",
+      "receta": "stats",
+      "formato": "svg",
+      "tema": "claro",
+      "ancho": 860,
+      "alto": 300,
+      "bytes": 3489,
+      "sha256": "cec304b9c5d2c6ad9eceb7f1e27297144653a4bb774461a1a8061077e2b6b44a",
+      "alt": "Tarjeta de estadísticas de sorena-skill (versión v2.0.0): 132 archivos, 6.892 líneas de código, 3 lenguajes y 148 casos de prueba detectados.",
+      "descripcion": "Proyecto, versión, archivos, líneas de código, lenguajes y casos de prueba.",
+      "fidelidad": "documentada"
+    },
+    {
+      "ruta": "stats-oscuro.svg",
+      "receta": "stats",
+      "formato": "svg",
+      "tema": "oscuro",
+      "ancho": 860,
+      "alto": 300,
+      "bytes": 3489,
+      "sha256": "db103e5225963e83552f8a148489cb4f3e345ebd78a844ebc6c0628671705e68",
+      "alt": "Tarjeta de estadísticas de sorena-skill (versión v2.0.0): 132 archivos, 6.892 líneas de código, 3 lenguajes y 148 casos de prueba detectados.",
+      "descripcion": "Proyecto, versión, archivos, líneas de código, lenguajes y casos de prueba.",
+      "fidelidad": "documentada"
+    }
+  ],
+  "avisos": []
+}

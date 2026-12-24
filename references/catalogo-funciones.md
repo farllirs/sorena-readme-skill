@@ -236,7 +236,7 @@ Notas transcritas y organizadas a partir de las capturas. Se conservan los nombr
 
 ---
 
-# Funciones añadidas por Claude (aprobadas)
+# Funciones añadidas (aprobadas)
 
 Son variables: la skill las activa según el tipo de página y los gustos de la persona.
 

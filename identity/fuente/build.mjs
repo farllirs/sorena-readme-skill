@@ -3,13 +3,13 @@
 import fs from 'fs';
 import path from 'path';
 import { createRequire } from 'module';
-const ROOT = process.env.MR_ROOT || '/home/claude/work/minasuki-render-1.1.1';
+const ROOT = process.env.MR_ROOT || (process.env.HOME + '/Minasuki Render');
 const require = createRequire(ROOT + '/package.json');
 const opentype = require('opentype.js');
 const { Resvg, initWasm } = await import('@resvg/resvg-wasm');
 await initWasm(fs.readFileSync(ROOT + '/node_modules/@resvg/resvg-wasm/index_bg.wasm'));
 
-const ASSETS = process.env.ASSETS || '/home/claude/work/sorena_banner_brief/assets';
+const ASSETS = process.env.ASSETS || path.resolve(path.dirname(new URL(import.meta.url).pathname), '../iconos/originales');
 const OUT = process.env.OUT || '/mnt/user-data/outputs/sorena-banner';
 const loadFont = f => { const b = fs.readFileSync(path.join(ROOT, 'fonts', f)); return opentype.parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength)); };
 const SERIF = loadFont('NotoSerif-Bold.ttf');

@@ -78,7 +78,7 @@ Este Skill cubre el **README y su apartado visual**. No cubre la estructura de c
 
 - **No generes, edites, recolorees, recortes ni exportes imágenes de la persona.** Solo si lo pide de forma expresa se genera algo, y el informe lo declara como generado por el agente. Los activos de `tools/activos/` no son imágenes de la persona: son gráficos generados con datos contados y siguen la misma regla de permiso expreso y declaración.
 - Si falta una imagen, no la inventes: pídela en `RECURSOS-PENDIENTES.md` (qué, tamaño, variantes, nombre de archivo, ruta). No enlaces en el README una imagen que no existe; deja el marcador `<!-- pendiente: nombre -->` y retíralo al recibirla.
-- **Autoría:** nunca atribuyas a Claude ni al Skill las imágenes de la persona. El informe distingue tres casos: original de la persona, procesada por el agente, generada por el agente.
+- **Autoría:** nunca atribuyas al agente ni al Skill las imágenes de la persona. El informe distingue tres casos: original de la persona, procesada por el agente, generada por el agente.
 - **Metadatos:** no elimines, reescribas ni añadas credenciales o metadatos de procedencia (por ejemplo C2PA) a ningún archivo. La forma de evitar confusión es que las imágenes del proyecto sean archivos de la persona.
 
 ## Reglas no negociables
