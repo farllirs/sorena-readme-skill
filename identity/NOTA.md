@@ -30,6 +30,8 @@ Los acentos parten de los colores reales de los iconos vigentes, con variantes d
 - `banner/png/sorena-banner-light.png`, `banner/png/sorena-banner-dark.png`: 1600×560.
 - `banner/png/sorena-banner-light@2x.png`, `banner/png/sorena-banner-dark@2x.png`: 3200×1120.
 - `fuente/banner-v2.mjs`: generador reproducible del banner v2 (lee `iconos/vigentes/` y `paleta.json`; requiere `MR_ROOT` o `~/Minasuki Render`).
+- `iconos/sorena-icono.svg`: icono oficial de la skill (anillo tricolor con Soi, Rena y Nagí y destellos).
+- `sorena-carga.html`: animación de pantalla de carga sin texto, autocontenida y adaptable a claro/oscuro.
 - `fuente/build.mjs`, `fuente/board.mjs`: generador de la composición anterior.
 
 ## Tipografía

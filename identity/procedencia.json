@@ -66,6 +66,13 @@
       "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb"
     },
     {
+      "ruta": "identity/iconos/sorena-icono.svg",
+      "autoria": "titular",
+      "tratamiento": "diseño del titular (icono oficial de la skill)",
+      "estado": "original",
+      "sha256": "f25eeeb2afd8f4e7c3e83bb6121a580e8804581363609f0dbb2fcd802c171539"
+    },
+    {
       "ruta": "identity/iconos/vigentes/nagi-sub.svg",
       "autoria": "titular",
       "tratamiento": "diseño del titular",

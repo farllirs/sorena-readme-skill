@@ -5,6 +5,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="identity/iconos/sorena-icono.svg" width="120" alt="Icono oficial de SORENA Skill">
+</p>
+
 # SORENA Skill
 
 Diseña y construye README de repositorio, README de perfil, páginas web y presentaciones con la dirección visual que elijas: extrae evidencia del proyecto, propone una estrategia, compone el resultado, lo previsualiza y lo audita.
@@ -79,6 +83,8 @@ Las decisiones de tecnología y estilo se guían en [`references/preguntas-y-tec
 </p>
 
 Los activos de `assets/` se generan con `node tools/activos/generar.mjs . --out assets --tokens identity/paleta.json`, llevan `activos.json` (hash, tema, alt y fidelidad) y se comprueban con `node tools/activos/verificar.mjs assets`. La animación se entrega como activo local: **su soporte en GitHub no está verificado** y no se promete dentro del README.
+
+El icono oficial de la skill es [`identity/iconos/sorena-icono.svg`](identity/iconos/sorena-icono.svg) y la animación de pantalla de carga, sin texto, es [`identity/sorena-carga.html`](identity/sorena-carga.html): un archivo HTML autónomo para abrir en local.
 
 ## Estructura del repositorio
 
