@@ -1,6 +1,6 @@
 # Recursos pendientes — imágenes del proyecto
 
-Todas las imágenes de este repositorio son diseño del titular (`farllirs`) y están registradas por hash en `identity/procedencia.json` (30 archivos, 0 credenciales C2PA). **No hay imágenes pendientes.**
+Todas las imágenes de este repositorio son diseño del titular (`farllirs`) y están registradas por hash en `identity/procedencia.json` (15 archivos, 0 credenciales C2PA). **No hay imágenes pendientes.**
 
 ## Comprobación
 

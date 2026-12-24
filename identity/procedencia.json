@@ -45,27 +45,6 @@
       "sha256": "ce2ec97b50f1405e8198a9b05c26662a751461f4aeff47c5797b33b75043ef34"
     },
     {
-      "ruta": "identity/iconos/dark/nagi-amber-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
-    },
-    {
-      "ruta": "identity/iconos/dark/rena-red-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "0d28c68a5630b289893d5bea3f546b76a898a3abeec0105fdd4f95a3b2a23cea"
-    },
-    {
-      "ruta": "identity/iconos/dark/soi-blue-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "687df822c2454f6eaa745e5a5edeb6a1b8bf7ef0be4ad10395fa96ac5878129e"
-    },
-    {
       "ruta": "identity/iconos/originales/nagi-amber.svg",
       "autoria": "titular",
       "tratamiento": "diseño del titular",
@@ -127,96 +106,6 @@
       "tratamiento": "diseño del titular",
       "estado": "original",
       "sha256": "976f1814984306f17a6c52228e5ea15c2155ab55667580d715ca50001e84c3e4"
-    },
-    {
-      "ruta": "identity/marca/png/nagi-dark-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "8178f3dd890c16e02cac9cb91b78109e98c9f44663c9bcf6f91f350387971d33"
-    },
-    {
-      "ruta": "identity/marca/png/nagi-light-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "8178f3dd890c16e02cac9cb91b78109e98c9f44663c9bcf6f91f350387971d33"
-    },
-    {
-      "ruta": "identity/marca/png/rena-dark-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "ea01396d4f9c6a2023e979c8ed8011f96fc028aa34434ac46abecac111f4ec7e"
-    },
-    {
-      "ruta": "identity/marca/png/rena-light-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "b9db5329352d57f4e2c5bed7689a32bca559d58dbf2dbc480233717890dce551"
-    },
-    {
-      "ruta": "identity/marca/png/soi-dark-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "6f3a57be8675847592bb3c57ae5e4ae949021a3b2bb5e653c15fa2b74df180ff"
-    },
-    {
-      "ruta": "identity/marca/png/soi-light-128.png",
-      "autoria": "titular",
-      "tratamiento": "diseño del titular",
-      "estado": "original",
-      "sha256": "39cec07c1c92a52d56dc6ccfe1fd45cc159722c14bec56b8bec79ffa05702e25"
-    },
-    {
-      "ruta": "identity/marca/svg/nagi-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/dark/nagi-amber-dark.svg",
-      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
-    },
-    {
-      "ruta": "identity/marca/svg/nagi-light.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/originales/nagi-amber.svg",
-      "sha256": "099835ff4a276af446c2915ac822a307601e78761e1ff712729a6435dcc12405"
-    },
-    {
-      "ruta": "identity/marca/svg/rena-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/dark/rena-red-dark.svg",
-      "sha256": "0d28c68a5630b289893d5bea3f546b76a898a3abeec0105fdd4f95a3b2a23cea"
-    },
-    {
-      "ruta": "identity/marca/svg/rena-light.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/originales/rena-red.svg",
-      "sha256": "52d277ff7c3f9f8b575e4113667ed46bfab6be6e65febdbc57c99b92c60d7cfb"
-    },
-    {
-      "ruta": "identity/marca/svg/soi-dark.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/dark/soi-blue-dark.svg",
-      "sha256": "687df822c2454f6eaa745e5a5edeb6a1b8bf7ef0be4ad10395fa96ac5878129e"
-    },
-    {
-      "ruta": "identity/marca/svg/soi-light.svg",
-      "autoria": "titular",
-      "tratamiento": "copia exacta",
-      "estado": "original",
-      "copiaDe": "identity/iconos/originales/soi-blue.svg",
-      "sha256": "d89acf56204836a52657c4de0d18ce5064270e2f78610dae040d56a00fc6d2cb"
     }
   ]
 }
